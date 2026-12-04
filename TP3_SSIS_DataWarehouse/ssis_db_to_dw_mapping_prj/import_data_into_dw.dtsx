@@ -1,0 +1,2776 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/19/2026 5:21:10 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="PC"
+  DTS:CreatorName="PC\amine"
+  DTS:DTSID="{B8034F6F-E23A-4EF6-9F80-951C3ADB3FE7}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1036"
+  DTS:ObjectName="import_data_into_dw"
+  DTS:PackageType="5"
+  DTS:VersionBuild="20"
+  DTS:VersionGUID="{9A2A3246-B859-4EC5-B870-C6FA3FCAA32C}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\import FactVentes"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{6DA4B87C-C574-4416-AFC5-DA9101632243}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="import FactVentes"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\import FactVentes\Agrégation"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Agrégation;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;3"
+              description="Agrège des données avec des fonctions telles que Moyenne, Somme, Nombre, Max.et Min. Par exemple, regroupez des données pour calculer la somme des ventes par produit ou la moyenne des visites par jour."
+              name="Agrégation"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le nombre approximatif de clés GROUP BY produites par l'agrégation. Basse indique 500 000 valeurs de clés, Moyenne indique 5 millions de valeurs de clés et Haute indique plus de 25 millions de valeurs de clés. Non spécifié indique qu'aucune valeur KeyScale n'est utilisée."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Spécifie le nombre exact de clés GROUP BY produites par l'agrégation. Si une valeur KeyScale est spécifiée, la valeur dans Keys est prioritaire."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le nombre approximatif de valeurs distinctes totalisé distinctement par l'agrégation dans une colonne. Basse indique 500 000 valeurs de clés, Moyenne indique 5 millions de valeurs de clés et Haute indique plus de 25 millions de valeurs de clés. Non spécifié indique qu'aucune valeur CountDistinctScale n'est utilisée."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Spécifie le nombre exact de valeurs distinctes totalisées distinctement par l'agrégation dans une colonne. Si une valeur CountDistinctScale est spécifiée, la valeur dans CountDistinctKeys est prioritaire."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le pourcentage possible d'extension de la mémoire pendant l'agrégation. Les valeurs valides vont de 1 à 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1]"
+                  name="Entrée d'agrégation 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1].Columns[quantity]"
+                      cachedDataType="numeric"
+                      cachedName="quantity"
+                      cachedPrecision="2"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1].Columns[montant]"
+                      cachedDataType="numeric"
+                      cachedName="montant"
+                      cachedPrecision="18"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[montant]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1].Columns[dim_time_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_time_key"
+                      cachedPrecision="18"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1].Columns[dim_prod_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_prod_key"
+                      cachedPrecision="18"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1].Columns[dim_region_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_region_key"
+                      cachedPrecision="18"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1]"
+                  name="Sortie d'agrégation 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le nombre approximatif de clés GROUP BY produites par l'agrégation. Basse indique 500 000 valeurs de clés, Moyenne indique 5 millions de valeurs de clés et Haute indique plus de 25 millions de valeurs de clés. Non spécifié indique qu'aucune valeur KeyScale n'est utilisée."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Spécifie le nombre exact de clés GROUP BY produites par l'agrégation. Si une valeur KeyScale est spécifiée, la valeur dans Keys est prioritaire."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_time_key]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_time_key]"
+                      name="dim_time_key"
+                      precision="18">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Spécifie l'ID de la colonne d'entrée utilisé dans l'agrégation."
+                          name="AggregationColumnId">#{Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie le type d'agrégation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indique si la colonne nécessite un traitement spécial, au cas où elle contiendrait des données dépassant la taille limite ou nécessiterait une précision au-delà du type de données float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie les options de comparaison de chaînes."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_prod_key]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_prod_key]"
+                      name="dim_prod_key"
+                      precision="18">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Spécifie l'ID de la colonne d'entrée utilisé dans l'agrégation."
+                          name="AggregationColumnId">#{Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie le type d'agrégation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indique si la colonne nécessite un traitement spécial, au cas où elle contiendrait des données dépassant la taille limite ou nécessiterait une précision au-delà du type de données float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie les options de comparaison de chaînes."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_region_key]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_region_key]"
+                      name="dim_region_key"
+                      precision="18">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Spécifie l'ID de la colonne d'entrée utilisé dans l'agrégation."
+                          name="AggregationColumnId">#{Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie le type d'agrégation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indique si la colonne nécessite un traitement spécial, au cas où elle contiendrait des données dépassant la taille limite ou nécessiterait une précision au-delà du type de données float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie les options de comparaison de chaînes."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[quantity]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[quantity]"
+                      name="quantity"
+                      precision="2">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Spécifie l'ID de la colonne d'entrée utilisé dans l'agrégation."
+                          name="AggregationColumnId">#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie le type d'agrégation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indique si la colonne nécessite un traitement spécial, au cas où elle contiendrait des données dépassant la taille limite ou nécessiterait une précision au-delà du type de données float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie les options de comparaison de chaînes."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[amount]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[amount]"
+                      name="amount"
+                      precision="18">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Spécifie l'ID de la colonne d'entrée utilisé dans l'agrégation."
+                          name="AggregationColumnId">#{Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[montant]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie le type d'agrégation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indique si la colonne nécessite un traitement spécial, au cas où elle contiendrait des données dépassant la taille limite ou nécessiterait une précision au-delà du type de données float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Spécifie les options de comparaison de chaînes."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\import FactVentes\DER Cles et Montant"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+              description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+              name="DER Cles et Montant"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée]"
+                  description="Entrée de la transformation de colonnes dérivées"
+                  name="Entrée de colonne dérivée">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[ord_date]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="ord_date"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[emp_id]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="emp_id"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[emp_id]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[reg_id]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="reg_id"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[reg_id]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[prod_id]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="prod_id"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[prod_id]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[quantity]"
+                      cachedDataType="numeric"
+                      cachedName="quantity"
+                      cachedPrecision="2"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée].Columns[unit_price]"
+                      cachedDataType="numeric"
+                      cachedName="unit_price"
+                      cachedPrecision="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[unit_price]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée]"
+                  description="Sortie par défaut de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  name="Sortie de colonne dérivée"
+                  synchronousInputId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]"
+                      name="dim_time_key"
+                      precision="18"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_NUMERIC,18,0)([YEAR]((DT_DBDATE)#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]}) * 10000 + [MONTH]((DT_DBDATE)#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]}) * 100 + [DAY]((DT_DBDATE)#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,18,0)(YEAR((DT_DBDATE)ord_date) * 10000 + MONTH((DT_DBDATE)ord_date) * 100 + DAY((DT_DBDATE)ord_date))</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]"
+                      name="dim_prod_key"
+                      precision="18"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_NUMERIC,18,0)[SUBSTRING]([TRIM](#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[prod_id]}),2,9)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,18,0)SUBSTRING(TRIM(prod_id),2,9)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]"
+                      name="dim_region_key"
+                      precision="18"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_NUMERIC,18,0)([SUBSTRING]([TRIM](#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[reg_id]}),2,9) + [SUBSTRING]([TRIM](#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[emp_id]}),2,9))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,18,0)(SUBSTRING(TRIM(reg_id),2,9) + SUBSTRING(TRIM(emp_id),2,9))</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[montant]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée].Columns[montant]"
+                      name="montant"
+                      precision="18"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">(DT_NUMERIC,18,0)(#{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]} * #{Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[unit_price]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_NUMERIC,18,0)(quantity * unit_price)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie d'erreur de colonne dérivée]"
+                  description="Sortie d'erreur de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de colonne dérivée"
+                  synchronousInputId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\import FactVentes\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[FactVentes]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\import FactVentes\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS 1]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[dim_time_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_time_key"
+                      cachedPrecision="18"
+                      externalMetadataColumnId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_time_key]"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_time_key]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[dim_prod_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_prod_key"
+                      cachedPrecision="18"
+                      externalMetadataColumnId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_prod_key]"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_prod_key]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[dim_region_key]"
+                      cachedDataType="numeric"
+                      cachedName="dim_region_key"
+                      cachedPrecision="18"
+                      externalMetadataColumnId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_region_key]"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[dim_region_key]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[quantity]"
+                      cachedDataType="numeric"
+                      cachedName="quantity"
+                      cachedPrecision="2"
+                      externalMetadataColumnId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[quantity]"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[quantity]" />
+                    <inputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[amount]"
+                      cachedDataType="numeric"
+                      cachedName="amount"
+                      cachedPrecision="18"
+                      externalMetadataColumnId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[amount]"
+                      lineageId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1].Columns[amount]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_time_key]"
+                      dataType="numeric"
+                      name="dim_time_key"
+                      precision="18" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_prod_key]"
+                      dataType="numeric"
+                      name="dim_prod_key"
+                      precision="18" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_region_key]"
+                      dataType="numeric"
+                      name="dim_region_key"
+                      precision="18" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[quantity]"
+                      dataType="numeric"
+                      name="quantity"
+                      precision="5" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[amount]"
+                      dataType="numeric"
+                      name="amount"
+                      precision="18" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\import FactVentes\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\import FactVentes\Ventes Source"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+              description="Source OLE DB"
+              name="Ventes Source"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset"></property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT c.ord_date, c.emp_id, c.reg_id, l.prod_id, l.quantity, l.unit_price
+FROM dbo.Commande c
+JOIN dbo.LigneCommande l ON l.ord_id = c.ord_id;</property>
+                <property
+                  dataType="System.String"
+                  description="Variable contenant la commande SQL à exécuter."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">2</property>
+                <property
+                  dataType="System.String"
+                  description="Mappages entre les paramètres de la commande SQL et les variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\import FactVentes\Ventes Source.Connections[OleDbConnection]"
+                  connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB]"
+                  name="Sortie de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                      name="ord_date"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                      name="emp_id"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                      name="reg_id"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                      name="prod_id"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[quantity]"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[quantity]"
+                      name="quantity"
+                      precision="2"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[unit_price]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[unit_price]"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].Columns[unit_price]"
+                      name="unit_price"
+                      precision="10"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                      dataType="wstr"
+                      length="10"
+                      name="ord_date" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                      dataType="wstr"
+                      length="10"
+                      name="emp_id" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                      dataType="wstr"
+                      length="10"
+                      name="reg_id" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                      dataType="wstr"
+                      length="10"
+                      name="prod_id" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[quantity]"
+                      dataType="numeric"
+                      name="quantity"
+                      precision="2" />
+                    <externalMetadataColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB].ExternalColumns[unit_price]"
+                      dataType="numeric"
+                      name="unit_price"
+                      precision="10" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                      dataType="wstr"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                      name="ord_date" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                      dataType="wstr"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                      name="emp_id" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                      dataType="wstr"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                      name="reg_id" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                      dataType="wstr"
+                      length="10"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                      name="prod_id" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[quantity]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[quantity]"
+                      name="quantity"
+                      precision="2" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[unit_price]"
+                      dataType="numeric"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[unit_price]"
+                      name="unit_price"
+                      precision="10" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\import FactVentes\Ventes Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\import FactVentes.Paths[Sortie d'agrégation 1]"
+              endId="Package\import FactVentes\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie d'agrégation 1"
+              startId="Package\import FactVentes\Agrégation.Outputs[Sortie d'agrégation 1]" />
+            <path
+              refId="Package\import FactVentes.Paths[Sortie de colonne dérivée]"
+              endId="Package\import FactVentes\Agrégation.Inputs[Entrée d'agrégation 1]"
+              name="Sortie de colonne dérivée"
+              startId="Package\import FactVentes\DER Cles et Montant.Outputs[Sortie de colonne dérivée]" />
+            <path
+              refId="Package\import FactVentes.Paths[Sortie de source OLE DB]"
+              endId="Package\import FactVentes\DER Cles et Montant.Inputs[Entrée de colonne dérivée]"
+              name="Sortie de source OLE DB"
+              startId="Package\import FactVentes\Ventes Source.Outputs[Sortie de source OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL Vider le DW"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{50F1B9E9-125D-44A3-9A1C-B2C7261510E6}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL Vider le DW"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}"
+          SQLTask:SqlStatementSource="DELETE FROM dbo.FactVentes;&#xA;DELETE FROM dbo.DimProduit;&#xA;DELETE FROM dbo.DimRegion;&#xA;DELETE FROM dbo.DimTime;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_Vider_DW"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Conteneur de séquences"
+      DTS:DTSID="{0EC1485E-8ED8-4DB3-A16E-3F85D19EBBFF}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_Vider_DW">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\SQL_Vider_DW\import DimProduit"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{4E5C69DD-AC50-4A01-825E-0F070BBB3325}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="import DimProduit"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit"
+                  componentClassID="Microsoft.DerivedColumn"
+                  contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+                  description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+                  name="DER Cle Produit"
+                  usesDispositions="true">
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Inputs[Entrée de colonne dérivée]"
+                      description="Entrée de la transformation de colonnes dérivées"
+                      name="Entrée de colonne dérivée">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Inputs[Entrée de colonne dérivée].Columns[prod_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="prod_id"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]" />
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie de colonne dérivée]"
+                      description="Sortie par défaut de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      name="Sortie de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]"
+                          name="dim_prod_key"
+                          precision="18"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_NUMERIC,18,0)[SUBSTRING]([TRIM](#{Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]}),2,9)</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_NUMERIC,18,0)SUBSTRING(TRIM(prod_id),2,9)</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie d'erreur de colonne dérivée]"
+                      description="Sortie d'erreur de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="DimProduit Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[DimProduit]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS 1]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].Columns[category]"
+                          cachedDataType="wstr"
+                          cachedLength="30"
+                          cachedName="category"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[category]"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].Columns[dim_prod_key]"
+                          cachedDataType="numeric"
+                          cachedName="dim_prod_key"
+                          cachedPrecision="18"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_prod_key]"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie de colonne dérivée].Columns[dim_prod_key]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].Columns[prod_name]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="prod_name"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[libelle]"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_prod_key]"
+                          dataType="numeric"
+                          name="dim_prod_key"
+                          precision="18" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[libelle]"
+                          dataType="wstr"
+                          length="100"
+                          name="libelle" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[category]"
+                          dataType="wstr"
+                          length="30"
+                          name="category" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimProduit\Produit Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Produit Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Produit]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          name="prod_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_name]"
+                          length="100"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]"
+                          name="prod_name"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[category]"
+                          length="30"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]"
+                          name="category"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          name="emp_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          length="40"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          name="emp_name"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="prod_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_name]"
+                          dataType="wstr"
+                          length="100"
+                          name="prod_name" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[category]"
+                          dataType="wstr"
+                          length="30"
+                          name="category" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          name="emp_name" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          name="prod_id" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_name]"
+                          dataType="wstr"
+                          length="100"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_name]"
+                          name="prod_name" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[category]"
+                          dataType="wstr"
+                          length="30"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[category]"
+                          name="category" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          name="emp_id" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          name="emp_name" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\SQL_Vider_DW\import DimProduit.Paths[Sortie de colonne dérivée]"
+                  endId="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de colonne dérivée"
+                  startId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Outputs[Sortie de colonne dérivée]" />
+                <path
+                  refId="Package\SQL_Vider_DW\import DimProduit.Paths[Sortie de source OLE DB]"
+                  endId="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit.Inputs[Entrée de colonne dérivée]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\SQL_Vider_DW\import DimProduit\Produit Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\SQL_Vider_DW\import DimRegion"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{205307DE-C2FB-4751-A632-2DD00607F7E1}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="import DimRegion"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="DimRegion Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[DimRegion]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS 1]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].Columns[dim_region_key]"
+                          cachedDataType="numeric"
+                          cachedName="dim_region_key"
+                          cachedPrecision="18"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_region_key]"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].Columns[emp_name]"
+                          cachedDataType="wstr"
+                          cachedLength="40"
+                          cachedName="emp_name"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[employee]"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_name]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].Columns[reg_name]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="reg_name"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[region]"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_name]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_region_key]"
+                          dataType="numeric"
+                          name="dim_region_key"
+                          precision="18" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[employee]"
+                          dataType="wstr"
+                          length="40"
+                          name="employee" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[region]"
+                          dataType="wstr"
+                          length="50"
+                          name="region" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key"
+                  componentClassID="Microsoft.DerivedColumn"
+                  contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+                  description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+                  name="dim_region_key"
+                  usesDispositions="true">
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée]"
+                      description="Entrée de la transformation de colonnes dérivées"
+                      name="Entrée de colonne dérivée">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée].Columns[reg_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="reg_id"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_id]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée].Columns[emp_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="emp_id"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_id]" />
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie de colonne dérivée]"
+                      description="Sortie par défaut de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      name="Sortie de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie de colonne dérivée].Columns[dim_region_key]"
+                          name="dim_region_key"
+                          precision="18"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_NUMERIC,18,0)([SUBSTRING]([TRIM](#{Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_id]}),2,9) + [SUBSTRING]([TRIM](#{Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_id]}),2,9))</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_NUMERIC,18,0)(SUBSTRING(TRIM(reg_id),2,9) + SUBSTRING(TRIM(emp_id),2,9))</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie d'erreur de colonne dérivée]"
+                      description="Sortie d'erreur de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Jointure Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset"></property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">SELECT DISTINCT c.reg_id, c.emp_id, v.emp_name, r.reg_name
+FROM dbo.Commande c
+JOIN dbo.Vendeur  v ON v.emp_id = c.emp_id
+JOIN dbo.Region   r ON r.reg_id = c.reg_id;</property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">2</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          name="reg_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          name="emp_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          length="40"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          name="emp_name"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_name]"
+                          length="20"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].Columns[reg_name]"
+                          name="reg_name"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          name="emp_name" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_name]"
+                          dataType="wstr"
+                          length="20"
+                          name="reg_name" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          name="reg_id" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          name="emp_id" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          name="emp_name" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_name]"
+                          dataType="wstr"
+                          length="20"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_name]"
+                          name="reg_name" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\SQL_Vider_DW\import DimRegion.Paths[Sortie de colonne dérivée]"
+                  endId="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de colonne dérivée"
+                  startId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Outputs[Sortie de colonne dérivée]" />
+                <path
+                  refId="Package\SQL_Vider_DW\import DimRegion.Paths[Sortie de source OLE DB]"
+                  endId="Package\SQL_Vider_DW\import DimRegion\dim_region_key.Inputs[Entrée de colonne dérivée]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\SQL_Vider_DW\import DimRegion\Jointure Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\SQL_Vider_DW\import DimTime"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{C3850056-9A23-475D-B3C1-F86D9FD906C8}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="import DimTime"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée"
+                  componentClassID="Microsoft.DerivedColumn"
+                  contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+                  description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+                  name="Colonne dérivée"
+                  usesDispositions="true">
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Inputs[Entrée de colonne dérivée]"
+                      description="Entrée de la transformation de colonnes dérivées"
+                      name="Entrée de colonne dérivée">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Inputs[Entrée de colonne dérivée].Columns[ord_date]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="ord_date"
+                          cachedSortKeyPosition="1"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]" />
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée]"
+                      description="Sortie par défaut de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      name="Sortie de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]"
+                          name="dim_time_key"
+                          precision="18"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_NUMERIC,18,0)([YEAR]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]}) * 10000 + [MONTH]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]}) * 100 + [DAY]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]}))</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_NUMERIC,18,0)(YEAR((DT_DBDATE)ord_date) * 10000 + MONTH((DT_DBDATE)ord_date) * 100 + DAY((DT_DBDATE)ord_date))</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[annee]"
+                          dataType="i2"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[annee]"
+                          name="annee"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_I2)[YEAR]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]})</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_I2)YEAR((DT_DBDATE)ord_date)</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[mois]"
+                          dataType="i2"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[mois]"
+                          name="mois"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_I2)[MONTH]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]})</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_I2)MONTH((DT_DBDATE)ord_date)</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[jour]"
+                          dataType="i2"
+                          errorOrTruncationOperation="Calcul"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[jour]"
+                          name="jour"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression de colonne dérivée"
+                              name="Expression">(DT_I2)[DAY]((DT_DBDATE)#{Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]})</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Expression claire de colonne dérivée"
+                              expressionType="Notify"
+                              name="FriendlyExpression">(DT_I2)DAY((DT_DBDATE)ord_date)</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée]"
+                      description="Sortie d'erreur de la transformation de colonnes dérivées"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de colonne dérivée"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Inputs[Entrée de colonne dérivée]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimTime\Dates Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Dates Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[DimTime]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS 1]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].Columns[dim_time_key]"
+                          cachedDataType="numeric"
+                          cachedName="dim_time_key"
+                          cachedPrecision="18"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_time_key]"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[dim_time_key]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].Columns[mois]"
+                          cachedDataType="i2"
+                          cachedName="mois"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[mois]"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[mois]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].Columns[jour]"
+                          cachedDataType="i2"
+                          cachedName="jour"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[jour]"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[jour]" />
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].Columns[annee]"
+                          cachedDataType="i2"
+                          cachedName="annee"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[year]"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[annee]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[dim_time_key]"
+                          dataType="numeric"
+                          name="dim_time_key"
+                          precision="18" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[year]"
+                          dataType="i2"
+                          name="year" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[mois]"
+                          dataType="i2"
+                          name="mois" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[jour]"
+                          dataType="i2"
+                          name="jour" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimTime\Dates Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Dates Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Commande]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                          name="ord_date"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_id]"
+                          dataType="numeric"
+                          name="ord_id"
+                          precision="10" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          name="ord_date" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                          name="ord_date" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\SQL_Vider_DW\import DimTime\Trier"
+                  componentClassID="Microsoft.Sort"
+                  contactInfo="Trier;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;1"
+                  description="Trie les données d'entrée en ordre croissant ou décroissant lorsque le tri ne peut pas être effectué à la source. Par exemple, triez les données de vente par 'id de client' avant leur enregistrement dans un fichier plat et leur diffusion dans un autre service. Remarque : nous ne recommandons pas cette transformation dans le cas de flux de données volumineux."
+                  name="Trier"
+                  version="1">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si la transformation de tri supprime les lignes comportant des valeurs de tri en double."
+                      name="EliminateDuplicates">true</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le nombre maximal de threads à utiliser pour le tri."
+                      expressionType="Notify"
+                      name="MaximumThreads">-1</property>
+                  </properties>
+                  <inputs>
+                    <input
+                      refId="Package\SQL_Vider_DW\import DimTime\Trier.Inputs[Entrée de tri]"
+                      name="Entrée de tri">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Trier.Inputs[Entrée de tri].Columns[ord_date]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="ord_date"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].Columns[ord_date]">
+                          <properties>
+                            <property
+                              dataType="System.Int32"
+                              description="Spécifie les options de comparaison pour les données caractères."
+                              name="NewComparisonFlags">0</property>
+                            <property
+                              dataType="System.Int32"
+                              description="Spécifie l'ordre de tri de la colonne."
+                              name="NewSortKeyPosition">1</property>
+                          </properties>
+                        </inputColumn>
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri]"
+                      isSorted="true"
+                      name="Sortie de tri">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri].Columns[ord_date]"
+                          name="ord_date"
+                          sortKeyPosition="1">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.Int32"
+                              description="Spécifie l'identificateur de traçabilité de la colonne d'entrée associé à cette colonne de sortie."
+                              name="SortColumnId">#{Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB].Columns[ord_date]}</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de colonne dérivée]"
+                  endId="Package\SQL_Vider_DW\import DimTime\Dates Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de colonne dérivée"
+                  startId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Outputs[Sortie de colonne dérivée]" />
+                <path
+                  refId="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de source OLE DB]"
+                  endId="Package\SQL_Vider_DW\import DimTime\Trier.Inputs[Entrée de tri]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\SQL_Vider_DW\import DimTime\Dates Source.Outputs[Sortie de source OLE DB]" />
+                <path
+                  refId="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de tri]"
+                  endId="Package\SQL_Vider_DW\import DimTime\Colonne dérivée.Inputs[Entrée de colonne dérivée]"
+                  name="Sortie de tri"
+                  startId="Package\SQL_Vider_DW\import DimTime\Trier.Outputs[Sortie de tri]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte]"
+      DTS:CreationName=""
+      DTS:DTSID="{0890F4B9-485D-4E95-9C9F-054F02C10132}"
+      DTS:From="Package\SQL Vider le DW"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte"
+      DTS:To="Package\SQL_Vider_DW" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{BCE0CDE7-FD32-4AE5-9662-A09C11A25083}"
+      DTS:From="Package\SQL_Vider_DW"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 1"
+      DTS:To="Package\import FactVentes" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="162.4,41.6"
+          Id="Package\import FactVentes"
+          TopLeft="714.999960934124,214.799998734395" />
+        <NodeLayout
+          Size="157.6,41.6"
+          Id="Package\SQL Vider le DW"
+          TopLeft="23.3333320584565,210.599998535514" />
+        <NodeLayout
+          Size="161.6,41.6"
+          Id="Package\SQL_Vider_DW\import DimProduit"
+          TopLeft="27.8999673540408,5.5" />
+        <NodeLayout
+          Size="161.6,41.6"
+          Id="Package\SQL_Vider_DW\import DimRegion"
+          TopLeft="27.9999987706544,57.366664943033" />
+        <NodeLayout
+          Size="152,41.6"
+          Id="Package\SQL_Vider_DW\import DimTime"
+          TopLeft="31.3333319218624,110.899999294877" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="230.4,207.2"
+          Size="230.4,250.4"
+          Id="Package\SQL_Vider_DW"
+          TopLeft="315.833316076962,110.933332561917" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte]"
+          TopLeft="180.933332058456,233.766665548716">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="134.899984018506,0"
+              Start="0,0"
+              End="127.399984018506,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="127.399984018506,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 1]"
+          TopLeft="546.233316076962,235.866665648156">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="168.766644857162,0"
+              Start="0,0"
+              End="161.266644857162,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="161.266644857162,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\import FactVentes">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="146.4,41.6"
+          Id="Package\import FactVentes\Ventes Source"
+          TopLeft="223.499996751547,146.499997898936" />
+        <NodeLayout
+          Size="176,41.6"
+          Id="Package\import FactVentes\DER Cles et Montant"
+          TopLeft="497.999992579222,147.999997794628" />
+        <EdgeLayout
+          Id="Package\import FactVentes.Paths[Sortie de source OLE DB]"
+          TopLeft="369.899996751547,168.049997846782">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="128.099995827675,0"
+              Start="0,0"
+              End="120.599995827675,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="120.599995827675,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="128.8,41.6"
+          Id="Package\import FactVentes\Agrégation"
+          TopLeft="786.999988272786,145.99999782443" />
+        <EdgeLayout
+          Id="Package\import FactVentes.Paths[Sortie de colonne dérivée]"
+          TopLeft="673.999992579222,167.799997809529">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="112.999995693564,0"
+              Start="0,0"
+              End="105.499995693564,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="105.499995693564,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="171.2,41.6"
+          Id="Package\import FactVentes\Destination OLE DB"
+          TopLeft="1021.99998477101,149.999997764826" />
+        <EdgeLayout
+          Id="Package\import FactVentes.Paths[Sortie d'agrégation 1]"
+          TopLeft="915.799988272786,168.799997794628">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="106.199996498227,0"
+              Start="0,0"
+              End="98.6999964982273,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="98.6999964982273,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\import FactVentes\Ventes Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\import FactVentes\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\SQL_Vider_DW\import DimProduit">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="184.8,41.6"
+          Id="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination"
+          TopLeft="759.666627099946,142.099999258717" />
+        <NodeLayout
+          Size="154.4,41.6"
+          Id="Package\SQL_Vider_DW\import DimProduit\DER Cle Produit"
+          TopLeft="372.999979920686,144.166665702396" />
+        <NodeLayout
+          Size="147.2,41.6"
+          Id="Package\SQL_Vider_DW\import DimProduit\Produit Source"
+          TopLeft="51.6666638437245,145.599998987516" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimProduit.Paths[Sortie de source OLE DB]"
+          TopLeft="198.866663843724,165.683332344956">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="174.133316076962,0"
+              Start="0,0"
+              End="166.633316076962,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="166.633316076962,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimProduit.Paths[Sortie de colonne dérivée]"
+          TopLeft="527.399979920686,163.933332480557">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="232.26664717926,0"
+              Start="0,0"
+              End="224.76664717926,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="224.76664717926,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimProduit\DimProduit Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimProduit\Produit Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\SQL_Vider_DW\import DimRegion">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="151.2,41.6"
+          Id="Package\SQL_Vider_DW\import DimRegion\Jointure Source"
+          TopLeft="231.499996632338,137.499998033047" />
+        <NodeLayout
+          Size="152,41.6"
+          Id="Package\SQL_Vider_DW\import DimRegion\dim_region_key"
+          TopLeft="524.999992176891,129.999998062849" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimRegion.Paths[Sortie de source OLE DB]"
+          TopLeft="382.699996632338,154.549998047948">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="142.299995544553,0"
+              Start="0,0"
+              End="134.799995544553,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="134.799995544553,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="184.8,41.6"
+          Id="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination"
+          TopLeft="821.499988287687,135.499998509884" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimRegion.Paths[Sortie de colonne dérivée]"
+          TopLeft="676.999992176891,153.549998286367">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="144.499996110796,0"
+              Start="0,0"
+              End="136.999996110796,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="136.999996110796,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimRegion\DimRegion Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimRegion\Jointure Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\SQL_Vider_DW\import DimTime">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="141.6,41.6"
+          Id="Package\SQL_Vider_DW\import DimTime\Dates Source"
+          TopLeft="271.999995946884,110.999998345971" />
+        <NodeLayout
+          Size="100,41.6"
+          Id="Package\SQL_Vider_DW\import DimTime\Trier"
+          TopLeft="511.999992370606,103.999998450279" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de source OLE DB]"
+          TopLeft="413.599995946884,128.299998398125">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="98.3999964237214,0"
+              Start="0,0"
+              End="90.8999964237214,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="90.8999964237214,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="154.4,41.6"
+          Id="Package\SQL_Vider_DW\import DimTime\Colonne dérivée"
+          TopLeft="726.999989166856,107.999998390675" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de tri]"
+          TopLeft="611.999992370606,126.799998420477">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="114.99999679625,0"
+              Start="0,0"
+              End="107.49999679625,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="107.49999679625,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="160.8,41.6"
+          Id="Package\SQL_Vider_DW\import DimTime\Dates Destination"
+          TopLeft="1004.99998502433,106.999998405576" />
+        <EdgeLayout
+          Id="Package\SQL_Vider_DW\import DimTime.Paths[Sortie de colonne dérivée]"
+          TopLeft="881.399989166856,128.299998398125">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="123.599995857477,0"
+              Start="0,0"
+              End="116.099995857477,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="116.099995857477,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimTime\Dates Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\SQL_Vider_DW\import DimTime\Dates Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="PC_SQLEXPRESS 1"
+  DTS:DTSID="{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.\SQLEXPRESS;Initial Catalog=DataDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-ssis_db_to_dw_mapping_prj-{780ACB2D-7EF9-48F7-A951-57B05B5E0EBD}PC\SQLEXPRESS 1;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
