@@ -1,0 +1,24 @@
+-- TP4 - Question 25 : les 3 rapports en MDX sur le cube [Vente]
+-- Base Analysis Services : VentesMultidimentionalProject (serveur localhost)
+-- A executer dans SSMS : Fichier > Nouveau > Requete MDX Analysis Services
+
+-- a. Montants totaux par categorie de produits
+SELECT {[Measures].[Amount]} ON COLUMNS,
+       NON EMPTY [Dim Produit].[Category].[Category].MEMBERS ON ROWS
+FROM [Vente];
+
+-- b. Montants totaux par mois et par region
+SELECT {[Measures].[Amount]} ON COLUMNS,
+       NON EMPTY [Dim Time].[Mois].[Mois].MEMBERS
+               * [Dim Region].[Region].[Region].MEMBERS ON ROWS
+FROM [Vente];
+
+-- c. Montants totaux par annee, mois, region, employe, categorie et produit
+SELECT {[Measures].[Amount]} ON COLUMNS,
+       NON EMPTY [Dim Time].[Year].[Year].MEMBERS
+               * [Dim Time].[Mois].[Mois].MEMBERS
+               * [Dim Region].[Region].[Region].MEMBERS
+               * [Dim Region].[Employee].[Employee].MEMBERS
+               * [Dim Produit].[Category].[Category].MEMBERS
+               * [Dim Produit].[Libelle].[Libelle].MEMBERS ON ROWS
+FROM [Vente];

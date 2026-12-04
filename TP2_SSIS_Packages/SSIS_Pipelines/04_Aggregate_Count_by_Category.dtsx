@@ -29,7 +29,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x003C_none_x003E_"
           DTS:CodePage="1252"
-          DTS:ConnectionString="C:\SSIS_Pipelines\output\04_Nb_produits_par_categorie.txt">
+          DTS:ConnectionString="C:\SSIS_Pipelines\TP2_SSIS_Packages\output\04_Nb_produits_par_categorie.txt">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"

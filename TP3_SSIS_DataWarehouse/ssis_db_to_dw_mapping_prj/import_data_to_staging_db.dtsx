@@ -1,0 +1,2355 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/19/2026 2:48:32 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="PC"
+  DTS:CreatorName="PC\amine"
+  DTS:DTSID="{C56B427D-7AE9-4D53-ABD5-EB1FDC385A59}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1036"
+  DTS:ObjectName="import_data_to_staging_db"
+  DTS:PackageType="5"
+  DTS:VersionBuild="24"
+  DTS:VersionGUID="{3DE641D3-A0C8-4314-BC55-5A7DC41BDFDC}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Conteneur de séquences"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Conteneur de séquences"
+      DTS:DTSID="{ADC21C3C-BE87-4BDF-A0B4-18906284E01E}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Conteneur de séquences">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences\Import LigneCommande Table"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{72c53e8e-ca2b-4c8a-a60c-c41f6cfbe966}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Import LigneCommande Table"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Commande Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[LigneCommande]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Connections[OleDbConnection]"
+                      connectionManagerID="{542C22B8-F8AB-4529-893E-82A2EF70B8B6}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_id]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]"
+                          name="ord_id"
+                          precision="10"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          name="prod_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[quantity]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[quantity]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[quantity]"
+                          name="quantity"
+                          precision="2"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[unit_price]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[unit_price]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[unit_price]"
+                          name="unit_price"
+                          precision="10"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_id]"
+                          dataType="numeric"
+                          name="ord_id"
+                          precision="10" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="prod_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[quantity]"
+                          dataType="numeric"
+                          name="quantity"
+                          precision="2" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[unit_price]"
+                          dataType="numeric"
+                          name="unit_price"
+                          precision="10" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_id]"
+                          dataType="numeric"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_id]"
+                          name="ord_id"
+                          precision="10" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          name="prod_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[quantity]"
+                          dataType="numeric"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[quantity]"
+                          name="quantity"
+                          precision="2" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[unit_price]"
+                          dataType="numeric"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[unit_price]"
+                          name="unit_price"
+                          precision="10" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Destination OLE DB"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[LigneCommande]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[ord_id]"
+                          cachedDataType="numeric"
+                          cachedName="ord_id"
+                          cachedPrecision="10"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_id]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[prod_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="prod_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_id]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[prod_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[quantity]"
+                          cachedDataType="numeric"
+                          cachedName="quantity"
+                          cachedPrecision="2"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[quantity]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[quantity]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[unit_price]"
+                          cachedDataType="numeric"
+                          cachedName="unit_price"
+                          cachedPrecision="10"
+                          externalMetadataColumnId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[unit_price]"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[unit_price]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_id]"
+                          dataType="numeric"
+                          name="ord_id"
+                          precision="10" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="prod_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[quantity]"
+                          dataType="numeric"
+                          name="quantity"
+                          precision="2" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[unit_price]"
+                          dataType="numeric"
+                          name="unit_price"
+                          precision="10" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Conteneur de séquences\Import LigneCommande Table.Paths[Sortie de source OLE DB]"
+                  endId="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences\Truncate LigneCommande"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tâche d'exécution de requêtes SQL"
+          DTS:DTSID="{480ba6eb-1e5e-4459-aed1-78621941bcf7}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate LigneCommande"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE LigneCommande;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Conteneur de séquences.PrecedenceConstraints[Contrainte 2 1 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{ecbdc004-9123-4963-883b-cdfb5b7696c5}"
+          DTS:From="Package\Conteneur de séquences\Truncate LigneCommande"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Contrainte 2 1 1"
+          DTS:To="Package\Conteneur de séquences\Import LigneCommande Table" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Conteneur de séquences 1"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Conteneur de séquences"
+      DTS:DTSID="{7CB65547-D378-403B-BA29-A0BFFD9B0F0E}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Conteneur de séquences 1">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Import Produit Table"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{e85c4cc2-34a6-4d21-995e-7c590a4a82b7}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Import Produit Table"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Produit Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Produit]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].Columns[prod_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="prod_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_id]"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].Columns[prod_name]"
+                          cachedDataType="wstr"
+                          cachedLength="100"
+                          cachedName="prod_name"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_name]"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].Columns[category]"
+                          cachedDataType="wstr"
+                          cachedLength="30"
+                          cachedName="category"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[category]"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="prod_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[prod_name]"
+                          dataType="wstr"
+                          length="100"
+                          name="prod_name" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[category]"
+                          dataType="wstr"
+                          length="30"
+                          name="category" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          name="emp_name" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Produit Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Produit]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Connections[OleDbConnection]"
+                      connectionManagerID="{542C22B8-F8AB-4529-893E-82A2EF70B8B6}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_id]"
+                          name="prod_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_name]"
+                          length="100"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[prod_name]"
+                          name="prod_name"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[category]"
+                          length="30"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].Columns[category]"
+                          name="category"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="prod_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[prod_name]"
+                          dataType="wstr"
+                          length="100"
+                          name="prod_name" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB].ExternalColumns[category]"
+                          dataType="wstr"
+                          length="30"
+                          name="category" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_id]"
+                          name="prod_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_name]"
+                          dataType="wstr"
+                          length="100"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[prod_name]"
+                          name="prod_name" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[category]"
+                          dataType="wstr"
+                          length="30"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[category]"
+                          name="category" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Conteneur de séquences 1\Import Produit Table.Paths[Sortie de source OLE DB]"
+                  endId="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\Conteneur de séquences 1\Import Produit Table\Produit Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Import Region Table"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{83eb3061-34ab-4088-933a-c2e7409e113b}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Import Region Table"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Region Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[Region]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].Columns[reg_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="reg_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_id]"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].Columns[reg_name]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="reg_name"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_name]"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_name]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_name]"
+                          dataType="wstr"
+                          length="20"
+                          name="reg_name" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import Region Table\Region Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Region Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Region]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Connections[OleDbConnection]"
+                      connectionManagerID="{542C22B8-F8AB-4529-893E-82A2EF70B8B6}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          name="reg_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_name]"
+                          length="20"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].Columns[reg_name]"
+                          name="reg_name"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_name]"
+                          dataType="wstr"
+                          length="20"
+                          name="reg_name" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          name="reg_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_name]"
+                          dataType="wstr"
+                          length="20"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_name]"
+                          name="reg_name" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Conteneur de séquences 1\Import Region Table.Paths[Sortie de source OLE DB]"
+                  endId="Package\Conteneur de séquences 1\Import Region Table\Region Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\Conteneur de séquences 1\Import Region Table\Region Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Import vendeur Table"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{D904FC3E-0A96-4EA4-8F4D-46E639444BA9}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Import vendeur Table"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Vendeurs Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[Vendeur]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].Columns[emp_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="emp_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_id]"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].Columns[emp_name]"
+                          cachedDataType="wstr"
+                          cachedLength="40"
+                          cachedName="emp_name"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_name]"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_name]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          name="emp_name" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Vendeurs Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Vendeur]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Connections[OleDbConnection]"
+                      connectionManagerID="{542C22B8-F8AB-4529-893E-82A2EF70B8B6}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          name="emp_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          length="40"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].Columns[emp_name]"
+                          name="emp_name"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          name="emp_name" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          name="emp_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          dataType="wstr"
+                          length="40"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_name]"
+                          name="emp_name" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Conteneur de séquences 1\Import vendeur Table.Paths[Sortie de source OLE DB]"
+                  endId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Truncate Produit"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tâche d'exécution de requêtes SQL"
+          DTS:DTSID="{adb60dee-ad03-4dc9-a308-d33cac2bc504}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate Produit"
+          DTS:ThreadHint="2">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE Produit;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Truncate Region"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tâche d'exécution de requêtes SQL"
+          DTS:DTSID="{48132255-3e78-43e7-94f0-7055b7c4b065}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate Region"
+          DTS:ThreadHint="1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE Region;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 1\Truncate Vendeur"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tâche d'exécution de requêtes SQL"
+          DTS:DTSID="{D99C699B-409F-4698-843C-E6547B1A404F}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate Vendeur"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE Vendeur;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte]"
+          DTS:CreationName=""
+          DTS:DTSID="{59B573E0-98AE-4957-9A3B-156FD59FD24F}"
+          DTS:From="Package\Conteneur de séquences 1\Truncate Vendeur"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Contrainte"
+          DTS:To="Package\Conteneur de séquences 1\Import vendeur Table" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{a5e88e65-6654-4e9e-a958-c985ee3ac41d}"
+          DTS:From="Package\Conteneur de séquences 1\Truncate Produit"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Contrainte 1"
+          DTS:To="Package\Conteneur de séquences 1\Import Produit Table" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte 2]"
+          DTS:CreationName=""
+          DTS:DTSID="{fe5406a0-92fa-43db-bbef-2cbb46c0957e}"
+          DTS:From="Package\Conteneur de séquences 1\Truncate Region"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Contrainte 2"
+          DTS:To="Package\Conteneur de séquences 1\Import Region Table" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Conteneur de séquences 2"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Conteneur de séquences"
+      DTS:DTSID="{139F2AA9-C632-4EAA-B531-B67C5B88CD5E}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Conteneur de séquences 2">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 2\Import Commande Table"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Tâche de flux de données"
+          DTS:DTSID="{871d3b41-34aa-4213-97cc-f7973991a1a3}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Import Commande Table"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+                  description="Destination OLE DB"
+                  name="Commande Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Commande]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC\SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB]"
+                      errorOrTruncationOperation="Insérer"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="Entrée de destination OLE DB">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].Columns[reg_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="reg_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_id]"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[reg_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].Columns[ord_id]"
+                          cachedDataType="numeric"
+                          cachedName="ord_id"
+                          cachedPrecision="10"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_id]"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].Columns[emp_id]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="emp_id"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_id]"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[emp_id]" />
+                        <inputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].Columns[ord_date]"
+                          cachedDataType="wstr"
+                          cachedLength="10"
+                          cachedName="ord_date"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_date]"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_date]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_id]"
+                          dataType="numeric"
+                          name="ord_id"
+                          precision="10" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB].ExternalColumns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          name="ord_date" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Outputs[Sortie d'erreur de destination OLE DB]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de destination OLE DB"
+                      synchronousInputId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source"
+                  componentClassID="Microsoft.OLEDBSource"
+                  contactInfo="Source OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;7"
+                  description="Source OLE DB"
+                  name="Commande Source"
+                  usesDispositions="true"
+                  version="7">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowset">[dbo].[Commande]</property>
+                    <property
+                      dataType="System.String"
+                      description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="Commande SQL à exécuter."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
+                    <property
+                      dataType="System.String"
+                      description="Variable contenant la commande SQL à exécuter."
+                      name="SqlCommandVariable"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Spécifie le mode utilisé pour accéder à la base de données."
+                      name="AccessMode"
+                      typeConverter="AccessMode">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Mappages entre les paramètres de la commande SQL et les variables."
+                      name="ParameterMapping"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Connections[OleDbConnection]"
+                      connectionManagerID="{542C22B8-F8AB-4529-893E-82A2EF70B8B6}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[PC_SQLEXPRESS]"
+                      description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                      name="OleDbConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB]"
+                      name="Sortie de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[reg_id]"
+                          name="reg_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]"
+                          dataType="numeric"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_id]"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_id]"
+                          name="ord_id"
+                          precision="10"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[emp_id]"
+                          name="emp_id"
+                          truncationRowDisposition="FailComponent" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].Columns[ord_date]"
+                          name="ord_date"
+                          truncationRowDisposition="FailComponent" />
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="reg_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_id]"
+                          dataType="numeric"
+                          name="ord_id"
+                          precision="10" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          name="emp_id" />
+                        <externalMetadataColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB].ExternalColumns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          name="ord_date" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB]"
+                      isErrorOut="true"
+                      name="Sortie d'erreur de source OLE DB">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_id]"
+                          dataType="numeric"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_id]"
+                          name="ord_id"
+                          precision="10" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[emp_id]"
+                          name="emp_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[reg_id]"
+                          name="reg_id" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                          dataType="wstr"
+                          length="10"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ord_date]"
+                          name="ord_date" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie d'erreur de source OLE DB].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Conteneur de séquences 2\Import Commande Table.Paths[Sortie de source OLE DB]"
+                  endId="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination.Inputs[Entrée de destination OLE DB]"
+                  name="Sortie de source OLE DB"
+                  startId="Package\Conteneur de séquences 2\Import Commande Table\Commande Source.Outputs[Sortie de source OLE DB]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Conteneur de séquences 2\Truncate Commande"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tâche d'exécution de requêtes SQL"
+          DTS:DTSID="{e7e0552e-48b4-4c5c-ae1f-fea7c65c05c3}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate Commande"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{0E4809AB-3A5C-44AB-9EAA-9E3355FB67F9}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE Commande;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Conteneur de séquences 2.PrecedenceConstraints[Contrainte 2 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{293f7f43-c8e8-4b90-b28f-7032c036db38}"
+          DTS:From="Package\Conteneur de séquences 2\Truncate Commande"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Contrainte 2 1"
+          DTS:To="Package\Conteneur de séquences 2\Import Commande Table" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte]"
+      DTS:CreationName=""
+      DTS:DTSID="{6B8700C4-9EEE-4555-891A-8AA2A65286DC}"
+      DTS:From="Package\Conteneur de séquences 1"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte"
+      DTS:To="Package\Conteneur de séquences 2" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{7E69C234-DE88-4935-A86C-8341F664A83C}"
+      DTS:From="Package\Conteneur de séquences 2"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 1"
+      DTS:To="Package\Conteneur de séquences" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="218.4,41.6"
+          Id="Package\Conteneur de séquences\Import LigneCommande Table"
+          TopLeft="407.999978008375,4.9333340625626" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences.PrecedenceConstraints[Contrainte 2 1 1]"
+          TopLeft="207.1,27.7666673567226">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="200.89997800837,0"
+              Start="0,0"
+              End="193.39997800837,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="193.39997800837,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="201.6,41.6"
+          Id="Package\Conteneur de séquences\Truncate LigneCommande"
+          TopLeft="5.5,9.0000006508826" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="631.2,105.6"
+          Size="631.2,148.8"
+          Id="Package\Conteneur de séquences"
+          TopLeft="862.208303271277,288.583332141555" />
+        <NodeLayout
+          Size="172.8,41.6"
+          Id="Package\Conteneur de séquences 1\Import Produit Table"
+          TopLeft="402.999978281558,65.2999995841583" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte 1]"
+          TopLeft="163.199999863406,87.3999995751178">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="239.799978418152,0"
+              Start="0,0"
+              End="232.299978418152,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="232.299978418152,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="172.8,41.6"
+          Id="Package\Conteneur de séquences 1\Import Region Table"
+          TopLeft="400.499978418152,148.499999005596" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte 2]"
+          TopLeft="162.366666575604,170.599998996556">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="238.133311842548,0"
+              Start="0,0"
+              End="230.633311842548,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="230.633311842548,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="176.8,41.6"
+          Id="Package\Conteneur de séquences 1\Import vendeur Table"
+          TopLeft="398.833311842549,5.5" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1.PrecedenceConstraints[Contrainte]"
+          TopLeft="167.1,27.59999999096">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="231.733311842548,0"
+              Start="0,0"
+              End="224.233311842548,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="224.233311842548,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="155.2,41.6"
+          Id="Package\Conteneur de séquences 1\Truncate Produit"
+          TopLeft="7.99999986340595,67.8999995660782" />
+        <NodeLayout
+          Size="155.2,41.6"
+          Id="Package\Conteneur de séquences 1\Truncate Region"
+          TopLeft="7.16666657560393,151.099998987516" />
+        <NodeLayout
+          Size="161.6,41.6"
+          Id="Package\Conteneur de séquences 1\Truncate Vendeur"
+          TopLeft="5.5,8.09999998191989" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="580.8,248"
+          Size="580.8,291.2"
+          Id="Package\Conteneur de séquences 1"
+          TopLeft="53.333350362048,23.1333344603247" />
+        <NodeLayout
+          Size="176.8,48"
+          Id="Package\Conteneur de séquences 2\Import Commande Table"
+          TopLeft="407.99997800837,5.5" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 2.PrecedenceConstraints[Contrainte 2 1]"
+          TopLeft="160.7,29.93333329416">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="247.29997800837,0"
+              Start="0,0"
+              End="239.79997800837,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="239.79997800837,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="155.2,41.6"
+          Id="Package\Conteneur de séquences 2\Truncate Commande"
+          TopLeft="5.5,9.56666658832" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="589.6,108.8"
+          Size="589.6,152"
+          Id="Package\Conteneur de séquences 2"
+          TopLeft="45.8333308291108,457.416664549791" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte]"
+          TopLeft="342.183340595579,314.333334460325">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,143.083330089467"
+              Start="0,0"
+              End="0,135.583330089467">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,135.583330089467" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 1]"
+          TopLeft="635.433330829111,533.416664549791">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="226.774972442167,-170.433332408236"
+              Start="0,0"
+              End="219.274972442167,-170.433332408236">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="109.387486221083,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="109.387486221083,0"
+                    Point2="113.387486221083,0"
+                    Point3="113.387486221083,-4" />
+                  <mssgle:LineSegment
+                    End="113.387486221083,-166.433332408236" />
+                  <mssgle:CubicBezierSegment
+                    Point1="113.387486221083,-166.433332408236"
+                    Point2="113.387486221083,-170.433332408236"
+                    Point3="117.387486221083,-170.433332408236" />
+                  <mssgle:LineSegment
+                    End="219.274972442167,-170.433332408236" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Conteneur de séquences 2\Import Commande Table">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="168,41.6"
+          Id="Package\Conteneur de séquences 2\Import Commande Table\Commande Source"
+          TopLeft="323.999982257685,94.1999993608395" />
+        <NodeLayout
+          Size="187.2,41.6"
+          Id="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination"
+          TopLeft="698.999989584089,90.9999986439943" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 2\Import Commande Table.Paths[Sortie de source OLE DB]"
+          TopLeft="491.999982257685,113.399999002417">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="207.000007326404,0"
+              Start="0,0"
+              End="199.500007326404,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="199.500007326404,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 2\Import Commande Table\Commande Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 2\Import Commande Table\Commande Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Conteneur de séquences\Import LigneCommande Table">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="168,41.6"
+          Id="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source"
+          TopLeft="323.999982257685,94.1999993608395" />
+        <NodeLayout
+          Size="171.2,41.6"
+          Id="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB"
+          TopLeft="696.999989613891,90.9999986439944" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences\Import LigneCommande Table.Paths[Sortie de source OLE DB]"
+          TopLeft="491.999982257685,113.399999002417">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="205.000007356206,0"
+              Start="0,0"
+              End="197.500007356206,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="197.500007356206,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences\Import LigneCommande Table\Commande Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences\Import LigneCommande Table\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Conteneur de séquences 1\Import Produit Table">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="147.2,41.6"
+          Id="Package\Conteneur de séquences 1\Import Produit Table\Produit Source"
+          TopLeft="319.833315619993,96.1999993310372" />
+        <NodeLayout
+          Size="166.4,41.6"
+          Id="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination"
+          TopLeft="690.999989703298,92.9999986141921" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1\Import Produit Table.Paths[Sortie de source OLE DB]"
+          TopLeft="467.033315619993,115.399998972615">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="223.966674083305,0"
+              Start="0,0"
+              End="216.466674083305,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="216.466674083305,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import Produit Table\Produit Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import Produit Table\Produit Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Conteneur de séquences 1\Import Region Table">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="147.2,41.6"
+          Id="Package\Conteneur de séquences 1\Import Region Table\Region Source"
+          TopLeft="324.999982242784,94.1999993608395" />
+        <NodeLayout
+          Size="166.4,41.6"
+          Id="Package\Conteneur de séquences 1\Import Region Table\Region Destination"
+          TopLeft="663.999990105629,92.999998614192" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1\Import Region Table.Paths[Sortie de source OLE DB]"
+          TopLeft="472.199982242784,114.399998987516">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="191.800007862845,0"
+              Start="0,0"
+              End="184.300007862845,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="184.300007862845,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import Region Table\Region Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import Region Table\Region Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Conteneur de séquences 1\Import vendeur Table">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="158.4,41.6"
+          Id="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source"
+          TopLeft="324.999982242784,96.1999993310372" />
+        <NodeLayout
+          Size="177.6,41.6"
+          Id="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination"
+          TopLeft="631.666632153923,97.0666659916772" />
+        <EdgeLayout
+          Id="Package\Conteneur de séquences 1\Import vendeur Table.Paths[Sortie de source OLE DB]"
+          TopLeft="483.399982242784,117.433332661357">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="148.26664991114,0"
+              Start="0,0"
+              End="140.76664991114,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="140.76664991114,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Conteneur de séquences 1\Import vendeur Table\Vendeurs Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
