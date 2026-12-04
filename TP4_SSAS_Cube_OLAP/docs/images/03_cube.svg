@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Le cube Vente : croiser les axes">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="559" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Le cube Vente : croiser les axes</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Chaque case contient un montant. Ici, les ventes 2025 par catégorie et par mois.</text>
+<g transform="matrix(0.8660254 0.5 0.8660254 -0.5 150 226)">
+<rect x="1" y="1" width="58" height="58" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="1" width="58" height="58" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="1" width="58" height="58" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="61" width="58" height="58" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="61" width="58" height="58" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="61" width="58" height="58" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="121" width="58" height="58" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="121" width="58" height="58" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="121" width="58" height="58" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g transform="matrix(0.8660254 0.5 0 1 150 226)">
+<rect x="1" y="1" width="58" height="58" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="30" y="35" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">12 090</text>
+<rect x="61" y="1" width="58" height="58" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="90" y="35" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">7 560</text>
+<rect x="121" y="1" width="58" height="58" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="150" y="35" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">17 550</text>
+<rect x="1" y="61" width="58" height="58" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="30" y="95" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">2 400</text>
+<rect x="61" y="61" width="58" height="58" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="90" y="95" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">8 600</text>
+<rect x="121" y="61" width="58" height="58" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="150" y="95" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">5 100</text>
+<rect x="1" y="121" width="58" height="58" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="30" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">415</text>
+<rect x="61" y="121" width="58" height="58" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="90" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">845</text>
+<rect x="121" y="121" width="58" height="58" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="150" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.1" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">304</text>
+</g>
+<g transform="matrix(0.8660254 -0.5 0 1 305.88 316.00)">
+<rect x="1" y="1" width="58" height="58" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="1" width="58" height="58" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="1" width="58" height="58" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="61" width="58" height="58" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="61" width="58" height="58" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="61" width="58" height="58" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="121" width="58" height="58" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="61" y="121" width="58" height="58" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="121" y="121" width="58" height="58" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<text x="140" y="260" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Informatique</text>
+<text x="140" y="320" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Mobilier</text>
+<text x="140" y="380" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Fournitures</text>
+<text x="167.98" y="445" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Janvier</text>
+<text x="219.94" y="475" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Février</text>
+<text x="271.9" y="505" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Mars</text>
+<text x="413.82" y="475" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">Régions</text>
+<text x="640" y="130" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Trois mesures</text>
+<g filter="url(#sh)"><rect x="640" y="148" width="520" height="52" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="660" y="171" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Quantity</text>
+<text x="660" y="189" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">somme des quantités</text>
+<text x="1140" y="182" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">58</text>
+<g filter="url(#sh)"><rect x="640" y="212" width="520" height="52" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="660" y="235" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Amount</text>
+<text x="660" y="253" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">somme des montants</text>
+<text x="1140" y="246" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">54 864</text>
+<g filter="url(#sh)"><rect x="640" y="276" width="520" height="52" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="660" y="299" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Fact Ventes Nombre</text>
+<text x="660" y="317" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">nombre de lignes de vente</text>
+<text x="1140" y="310" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">20</text>
+<g filter="url(#sh)"><rect x="640" y="360" width="520" height="150" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="660" y="388" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="start" xml:space="preserve" letter-spacing="1">LIRE UNE CASE</text>
+<text x="660" y="412" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Catégorie × Mois × Région</text>
+<text x="660" y="434" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">En février, le mobilier a rapporté 8 600.</text>
+<text x="660" y="453" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">C'est le seul mois où il dépasse l'informatique.</text>
+<text x="660" y="472" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">La 3e direction du cube ajoute la région.</text>
+</svg>

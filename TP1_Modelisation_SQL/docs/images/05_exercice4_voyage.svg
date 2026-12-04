@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Exercice 4 · Agence de voyage : huit critères d'analyse">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="559" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Exercice 4 · Agence de voyage : huit critères d'analyse</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">La date sert deux fois : date d'achat et date de départ. C'est une dimension à rôles multiples.</text>
+<line x1="600" y1="310" x2="230" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="310" x2="970" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="310" x2="190" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="310" x2="1010" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="310" x2="230" y2="450" stroke="#94a3b8" stroke-width="2"/>
+<line x1="600" y1="310" x2="970" y2="450" stroke="#94a3b8" stroke-width="2"/>
+<path d="M570 290 C540 250, 540 220, 570 180" fill="none" stroke="#d97706" stroke-width="2.2"/><path d="M630 290 C660 250, 660 220, 630 180" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<g filter="url(#sh)"><rect x="105.0" y="147.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="230" y="168" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">DESTINATION</text>
+<text x="230" y="185" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">hôtel ← ville ← région ← pays</text>
+<g filter="url(#sh)"><rect x="845.0" y="147.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="970" y="168" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">FORFAIT</text>
+<text x="970" y="185" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">forfait ← type de forfait</text>
+<g filter="url(#sh)"><rect x="65.0" y="287.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="190" y="308" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">CLIENT</text>
+<text x="190" y="325" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">client ← groupe d'âge</text>
+<g filter="url(#sh)"><rect x="885.0" y="287.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="1010" y="308" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">CANAL</text>
+<text x="1010" y="325" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">canal ← catégorie</text>
+<g filter="url(#sh)"><rect x="105.0" y="427.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="230" y="448" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">PROMOTION</text>
+<text x="230" y="465" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">promotion ← catégorie</text>
+<g filter="url(#sh)"><rect x="845.0" y="427.0" width="250" height="46" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="970" y="448" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">MODE_PAIEMENT</text>
+<text x="970" y="465" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">mode ← catégorie</text>
+<g filter="url(#sh)"><rect x="490.0" y="137.0" width="220" height="46" rx="9" fill="#fff" stroke="#d97706" stroke-width="1.6"/></g>
+<text x="600" y="158" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">DATE</text>
+<text x="600" y="175" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">jour ← mois ← année</text>
+<g filter="url(#sh)"><rect x="485.0" y="287.0" width="230" height="46" rx="9" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/></g>
+<text x="600" y="308" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">FAIT_VENTES</text>
+<text x="600" y="325" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">nombre_ventes, montant_ventes</text>
+<rect x="495.5" y="225" width="49.0" height="22" rx="11" fill="#fff" stroke="#d97706"/>
+<text x="520" y="240" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#d97706" text-anchor="middle" xml:space="preserve">achat</text>
+<rect x="654.6" y="225" width="54.8" height="22" rx="11" fill="#fff" stroke="#d97706"/>
+<text x="682" y="240" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#d97706" text-anchor="middle" xml:space="preserve">départ</text>
+<text x="600" y="520" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">Sous chaque dimension : sa hiérarchie, du détail au général.</text>
+</svg>

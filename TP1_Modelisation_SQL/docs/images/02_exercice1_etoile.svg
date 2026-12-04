@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Exercice 1 · Ventes de vaisselle jetable">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Exercice 1 · Ventes de vaisselle jetable</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Trois axes autour d'un fait : combien d'articles vendus, où, quand et de quel type ?</text>
+<path d="M330 190 C385 190, 385 190, 440 190" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="330" cy="190" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="330" y="193.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="440" cy="190" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="440" y="193.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">N</text>
+<path d="M870 190 C815 190, 815 190, 760 190" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="870" cy="190" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="870" y="193.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="760" cy="190" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="760" y="193.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">N</text>
+<path d="M600 360 C600 323, 600 323, 600 286" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="600" cy="360" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="600" y="363.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="600" cy="286" r="9" fill="#fff" stroke="#94a3b8"/>
+<text x="600" y="289.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#334155" text-anchor="middle" xml:space="preserve">N</text>
+<g filter="url(#sh)"><clipPath id="c1"><rect x="40" y="110" width="280" height="212" rx="10"/></clipPath><g clip-path="url(#c1)"><rect x="40" y="110" width="280" height="212" fill="#fff"/><rect x="40" y="110" width="280" height="36" fill="#0f172a"/></g><rect x="40" y="110" width="280" height="212" rx="10" fill="none" stroke="#cbd5e1"/></g>
+<text x="54" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">DIM_LIEU</text>
+<text x="306" y="133" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#e2e8f0" text-anchor="end" xml:space="preserve">où ?</text>
+<rect x="50" y="154" width="24" height="15" rx="4" fill="#fef3c7"/>
+<text x="62" y="165" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK</text>
+<text x="98" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_lieu</text>
+<text x="308" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="40" x2="320" y1="172" y2="172" stroke="#f1f5f9"/>
+<text x="98" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">enseigne</text>
+<text x="308" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<line x1="40" x2="320" y1="196" y2="196" stroke="#f1f5f9"/>
+<text x="98" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">type_surface</text>
+<text x="308" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<line x1="40" x2="320" y1="220" y2="220" stroke="#f1f5f9"/>
+<text x="98" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">code_postal</text>
+<text x="308" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<line x1="40" x2="320" y1="244" y2="244" stroke="#f1f5f9"/>
+<text x="98" y="261" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">ville</text>
+<text x="308" y="261" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<line x1="40" x2="320" y1="268" y2="268" stroke="#f1f5f9"/>
+<text x="98" y="285" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">departement</text>
+<text x="308" y="285" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<line x1="40" x2="320" y1="292" y2="292" stroke="#f1f5f9"/>
+<text x="98" y="309" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">region</text>
+<text x="308" y="309" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<g filter="url(#sh)"><clipPath id="c2"><rect x="450" y="110" width="300" height="164" rx="10"/></clipPath><g clip-path="url(#c2)"><rect x="450" y="110" width="300" height="164" fill="#fff"/><rect x="450" y="110" width="300" height="36" fill="#7c3aed"/></g><rect x="450" y="110" width="300" height="164" rx="10" fill="none" stroke="#cbd5e1"/></g>
+<text x="464" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">FAIT_VENTES</text>
+<text x="736" y="133" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#e2e8f0" text-anchor="end" xml:space="preserve">table de faits</text>
+<rect x="460" y="154" width="42" height="15" rx="4" fill="#fef3c7"/>
+<text x="481" y="165" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK FK</text>
+<text x="508" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_lieu</text>
+<text x="738" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="450" x2="750" y1="172" y2="172" stroke="#f1f5f9"/>
+<rect x="460" y="178" width="42" height="15" rx="4" fill="#fef3c7"/>
+<text x="481" y="189" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK FK</text>
+<text x="508" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_periode</text>
+<text x="738" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="450" x2="750" y1="196" y2="196" stroke="#f1f5f9"/>
+<rect x="460" y="202" width="42" height="15" rx="4" fill="#fef3c7"/>
+<text x="481" y="213" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK FK</text>
+<text x="508" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_type_article</text>
+<text x="738" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="450" x2="750" y1="220" y2="220" stroke="#f1f5f9"/>
+<text x="508" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">nombre_articles</text>
+<text x="738" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="450" x2="750" y1="244" y2="244" stroke="#f1f5f9"/>
+<text x="508" y="261" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">chiffre_affaires</text>
+<text x="738" y="261" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">decimal</text>
+<g filter="url(#sh)"><clipPath id="c3"><rect x="880" y="110" width="280" height="140" rx="10"/></clipPath><g clip-path="url(#c3)"><rect x="880" y="110" width="280" height="140" fill="#fff"/><rect x="880" y="110" width="280" height="36" fill="#0f172a"/></g><rect x="880" y="110" width="280" height="140" rx="10" fill="none" stroke="#cbd5e1"/></g>
+<text x="894" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">DIM_PERIODE</text>
+<text x="1146" y="133" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#e2e8f0" text-anchor="end" xml:space="preserve">quand ?</text>
+<rect x="890" y="154" width="24" height="15" rx="4" fill="#fef3c7"/>
+<text x="902" y="165" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK</text>
+<text x="938" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_periode</text>
+<text x="1148" y="165" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="880" x2="1160" y1="172" y2="172" stroke="#f1f5f9"/>
+<text x="938" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">mois</text>
+<text x="1148" y="189" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="880" x2="1160" y1="196" y2="196" stroke="#f1f5f9"/>
+<text x="938" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">trimestre</text>
+<text x="1148" y="213" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="880" x2="1160" y1="220" y2="220" stroke="#f1f5f9"/>
+<text x="938" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">annee</text>
+<text x="1148" y="237" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<g filter="url(#sh)"><clipPath id="c4"><rect x="460" y="370" width="280" height="92" rx="10"/></clipPath><g clip-path="url(#c4)"><rect x="460" y="370" width="280" height="92" fill="#fff"/><rect x="460" y="370" width="280" height="36" fill="#0f172a"/></g><rect x="460" y="370" width="280" height="92" rx="10" fill="none" stroke="#cbd5e1"/></g>
+<text x="474" y="394" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="start" xml:space="preserve">DIM_TYPE_ARTICLE</text>
+<text x="726" y="393" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#e2e8f0" text-anchor="end" xml:space="preserve">quoi ?</text>
+<rect x="470" y="414" width="24" height="15" rx="4" fill="#fef3c7"/>
+<text x="482" y="425" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#b45309" text-anchor="middle" xml:space="preserve">PK</text>
+<text x="518" y="425" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">id_type_article</text>
+<text x="728" y="425" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">int</text>
+<line x1="460" x2="740" y1="432" y2="432" stroke="#f1f5f9"/>
+<text x="518" y="449" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#0f172a" text-anchor="start" xml:space="preserve">libelle_type</text>
+<text x="728" y="449" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="end" xml:space="preserve">varchar</text>
+<g filter="url(#sh)"><rect x="880" y="330" width="280" height="132" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="900" y="358" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="start" xml:space="preserve" letter-spacing="1">LE GRAIN</text>
+<text x="900" y="382" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Une ligne de faits</text>
+<text x="900" y="404" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">par lieu, par mois</text>
+<text x="900" y="423" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">et par type d'article.</text>
+</svg>

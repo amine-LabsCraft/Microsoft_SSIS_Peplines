@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="470" viewBox="0 0 1240 470" role="img" aria-label="Une seule chaîne, quatre TP">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs><style> @media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<rect x="0.5" y="0.5" width="1239" height="469" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Une seule chaîne, quatre TP</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Les points suivent le trajet des données, de la base de gestion jusqu'aux rapports.</text>
+<g filter="url(#sh)"><path d="M40 166 v104 a80.0 16 0 0 0 160 0 v-104" fill="#fff" stroke="#2563eb" stroke-width="1.6"/><ellipse cx="120.0" cy="166" rx="80.0" ry="16" fill="#e2e8f0" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="120" y="212" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">GestionDB</text>
+<text x="120" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">base de gestion</text>
+<rect x="81.2" y="246" width="77.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="120" y="260" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">5 tables</text>
+<g filter="url(#sh)"><path d="M290 166 v104 a80.0 16 0 0 0 160 0 v-104" fill="#fff" stroke="#0891b2" stroke-width="1.6"/><ellipse cx="370.0" cy="166" rx="80.0" ry="16" fill="#e2e8f0" stroke="#0891b2" stroke-width="1.6"/></g>
+<text x="370" y="212" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">Staging</text>
+<text x="370" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">copie de travail</text>
+<rect x="331.2" y="246" width="77.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="370" y="260" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">5 tables</text>
+<g filter="url(#sh)"><path d="M540 166 v104 a80.0 16 0 0 0 160 0 v-104" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/><ellipse cx="620.0" cy="166" rx="80.0" ry="16" fill="#e2e8f0" stroke="#7c3aed" stroke-width="1.6"/></g>
+<text x="620" y="212" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">DataDW</text>
+<text x="620" y="232" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">entrepôt en étoile</text>
+<rect x="559.6" y="246" width="120.8" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="260" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">3 axes, 1 fait</text>
+<g filter="url(#sh)"><rect x="790" y="150" width="160" height="136" rx="12" fill="#fff" stroke="#c2410c" stroke-width="1.6"/></g>
+<g transform="matrix(0.8660254 0.5 0.8660254 -0.5 823 196)">
+<rect x="1" y="1" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="1" width="16" height="16" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="1" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="19" width="16" height="16" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="19" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="19" width="16" height="16" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="37" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="37" width="16" height="16" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="37" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g transform="matrix(0.8660254 0.5 0 1 823 196)">
+<rect x="1" y="1" width="16" height="16" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="1" width="16" height="16" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="1" width="16" height="16" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="19" width="16" height="16" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="19" width="16" height="16" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="19" width="16" height="16" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="37" width="16" height="16" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="37" width="16" height="16" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="37" width="16" height="16" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g transform="matrix(0.8660254 -0.5 0 1 869.77 223.00)">
+<rect x="1" y="1" width="16" height="16" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="1" width="16" height="16" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="1" width="16" height="16" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="19" width="16" height="16" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="19" width="16" height="16" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="19" width="16" height="16" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="37" width="16" height="16" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="19" y="37" width="16" height="16" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="37" y="37" width="16" height="16" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<text x="870" y="310" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">Cube Vente</text>
+<g filter="url(#sh)"><rect x="1040" y="150" width="160" height="136" rx="12" fill="#fff" stroke="#059669" stroke-width="1.6"/></g>
+<path d="M1066 264 v-68 a4 4 0 0 1 4 -4 h20 a4 4 0 0 1 4 4 v68 z" fill="#2563eb"/>
+<path d="M1106 264 v-36 a4 4 0 0 1 4 -4 h20 a4 4 0 0 1 4 4 v36 z" fill="#059669"/>
+<path d="M1146 264 v-8 a4 4 0 0 1 4 -4 h20 a4 4 0 0 1 4 4 v8 z" fill="#d97706"/>
+<line x1="1056" x2="1184" y1="264" y2="264" stroke="#cbd5e1"/>
+<text x="1120" y="310" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">Rapports</text>
+<path d="M202 218 C244 218, 244 218, 286 218" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#m-src)"/>
+<circle class="dot" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M202 218 C244 218, 244 218, 286 218"/></circle>
+<circle class="dot" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M202 218 C244 218, 244 218, 286 218"/></circle>
+<rect x="223.7" y="173" width="40.6" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="244" y="188" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP3</text>
+<path d="M452 218 C494 218, 494 218, 536 218" fill="none" stroke="#0891b2" stroke-width="2" marker-end="url(#m-cy)"/>
+<circle class="dot" r="4.5" fill="#0891b2" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M452 218 C494 218, 494 218, 536 218"/></circle>
+<circle class="dot" r="4.5" fill="#0891b2" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M452 218 C494 218, 494 218, 536 218"/></circle>
+<rect x="473.7" y="173" width="40.6" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="494" y="188" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP3</text>
+<path d="M702 218 C744 218, 744 218, 786 218" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m-tf)"/>
+<circle class="dot" r="4.5" fill="#7c3aed" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M702 218 C744 218, 744 218, 786 218"/></circle>
+<circle class="dot" r="4.5" fill="#7c3aed" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M702 218 C744 218, 744 218, 786 218"/></circle>
+<rect x="723.6" y="173" width="40.8" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="744" y="188" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP4</text>
+<path d="M952 218 C994 218, 994 218, 1036 218" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#m-or)"/>
+<circle class="dot" r="4.5" fill="#c2410c" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M952 218 C994 218, 994 218, 1036 218"/></circle>
+<circle class="dot" r="4.5" fill="#c2410c" stroke="#fff" stroke-width="1.5"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M952 218 C994 218, 994 218, 1036 218"/></circle>
+<rect x="973.6" y="173" width="40.8" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="994" y="188" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP4</text>
+<rect x="76.0" y="117" width="88.0" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="120" y="132" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP1 : création</text>
+<rect x="574.0" y="117" width="92.0" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="620" y="132" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP1 : structure</text>
+<path d="M120 292 V372 H322" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#m-src)"/>
+<circle class="dot" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite" path="M120 292 V372 H322"/></circle>
+<circle class="dot" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"><animateMotion dur="3.2s" begin="-1.06667s" repeatCount="indefinite" path="M120 292 V372 H322"/></circle>
+<circle class="dot" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"><animateMotion dur="3.2s" begin="-2.13333s" repeatCount="indefinite" path="M120 292 V372 H322"/></circle>
+<rect x="194.7" y="361" width="40.6" height="22" rx="11" fill="#fff" stroke="#0f172a"/>
+<text x="215" y="376" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle" xml:space="preserve">TP2</text>
+<g filter="url(#sh)"><rect x="330" y="340" width="560" height="66" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" x="350" y="357" width="30" height="30" viewBox="0 0 32 32"><defs><linearGradient id="l5_SVGSuUii0pt" x1="4.494" x2="13.832" y1="-2092.086" y2="-2075.914" gradientTransform="translate(0 2100)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18884f"/><stop offset=".5" stop-color="#117e43"/><stop offset="1" stop-color="#0b6631"/></linearGradient></defs><path fill="#185c37" d="M19.581 15.35L8.512 13.4v14.409A1.19 1.19 0 0 0 9.705 29h19.1A1.19 1.19 0 0 0 30 27.809V22.5Z"/><path fill="#21a366" d="M19.581 3H9.705a1.19 1.19 0 0 0-1.193 1.191V9.5L19.581 16l5.861 1.95L30 16V9.5Z"/><path fill="#107c41" d="M8.512 9.5h11.069V16H8.512Z"/><path d="M16.434 8.2H8.512v16.25h7.922a1.2 1.2 0 0 0 1.194-1.191V9.391A1.2 1.2 0 0 0 16.434 8.2" opacity=".1"/><path d="M15.783 8.85H8.512V25.1h7.271a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path d="M15.783 8.85H8.512V23.8h7.271a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path d="M15.132 8.85h-6.62V23.8h6.62a1.2 1.2 0 0 0 1.194-1.191V10.041a1.2 1.2 0 0 0-1.194-1.191" opacity=".2"/><path fill="url(#l5_SVGSuUii0pt)" d="M3.194 8.85h11.938a1.193 1.193 0 0 1 1.194 1.191v11.918a1.193 1.193 0 0 1-1.194 1.191H3.194A1.19 1.19 0 0 1 2 21.959V10.041A1.19 1.19 0 0 1 3.194 8.85"/><path fill="#fff" d="m5.7 19.873l2.511-3.884l-2.3-3.862h1.847L9.013 14.6c.116.234.2.408.238.524h.017q.123-.281.26-.546l1.342-2.447h1.7l-2.359 3.84l2.419 3.905h-1.809l-1.45-2.711A2.4 2.4 0 0 1 9.2 16.8h-.024a1.7 1.7 0 0 1-.168.351l-1.493 2.722Z"/><path fill="#33c481" d="M28.806 3h-9.225v6.5H30V4.191A1.19 1.19 0 0 0 28.806 3"/><path fill="#107c41" d="M19.581 16H30v6.5H19.581Z"/></svg>
+<text x="396" y="368" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Fichiers texte et classeur Excel</text>
+<text x="396" y="388" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">cinq packages : extraction, tri, répartition, comptage, jointure</text>
+<text x="40" y="442" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#334155" text-anchor="start" xml:space="preserve">Même total à chaque étape : 54 864. Aucune vente perdue en chemin.</text>
+</svg>

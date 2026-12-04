@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Déployer puis traiter : deux étapes différentes">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="469" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Déployer puis traiter : deux étapes différentes</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Un cube déployé mais non traité existe bien, mais il est vide.</text>
+<g filter="url(#sh)"><clipPath id="c1"><rect x="40" y="190" width="200" height="106" rx="12"/></clipPath><g clip-path="url(#c1)"><rect x="40" y="190" width="200" height="106" fill="#fff"/><rect x="40" y="190" width="200" height="5" fill="#94a3b8"/></g><rect x="40" y="190" width="200" height="106" rx="12" fill="none" stroke="#cbd5e1"/></g>
+<text x="56" y="216" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#94a3b8" text-anchor="start" xml:space="preserve" letter-spacing="1">VISUAL STUDIO</text>
+<text x="56" y="238" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Le projet</text>
+<text x="56" y="260" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">des fichiers</text>
+<text x="56" y="278" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">sur le PC</text>
+<g filter="url(#sh)"><rect x="360" y="112" width="300" height="300" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="380" y="142" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">1 · Déployé</text>
+<text x="380" y="162" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">la structure est sur le serveur</text>
+<g transform="matrix(0.8660254 0.5 0.8660254 -0.5 422 236)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g transform="matrix(0.8660254 0.5 0 1 422 236)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#94a3b8" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">–</text>
+</g>
+<g transform="matrix(0.8660254 -0.5 0 1 510.33 287.00)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g filter="url(#sh)"><rect x="820" y="112" width="340" height="300" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="840" y="142" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">2 · Traité</text>
+<text x="840" y="162" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">les données sont chargées</text>
+<g transform="matrix(0.8660254 0.5 0.8660254 -0.5 902 236)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<g transform="matrix(0.8660254 0.5 0 1 902 236)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">12 090</text>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">7 560</text>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="22" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">17 550</text>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">2 400</text>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">8 600</text>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="56" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">5 100</text>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="17" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">415</text>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="51" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">845</text>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="85" y="90" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.989999999999999" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">304</text>
+</g>
+<g transform="matrix(0.8660254 -0.5 0 1 990.33 287.00)">
+<rect x="1" y="1" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="1" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="1" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="35" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="35" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="35" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="1" y="69" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="35" y="69" width="32" height="32" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="69" y="69" width="32" height="32" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25"/>
+</g>
+<path d="M244 244 C299 244, 299 244, 354 244" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#m-src)"/>
+<rect x="265.3" y="233" width="67.3" height="22" rx="11" fill="#fff" stroke="#2563eb"/>
+<text x="299" y="248" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle" xml:space="preserve">Déployer</text>
+<path d="M664 244 C739 244, 739 244, 814 244" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#m-dst)"/>
+<rect x="711.7" y="233" width="54.5" height="22" rx="11" fill="#fff" stroke="#059669"/>
+<text x="739" y="248" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#059669" text-anchor="middle" xml:space="preserve">Traiter</text>
+<text x="40" y="444" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Après chaque rechargement de DataDW, il faut traiter le cube de nouveau pour voir les nouveaux chiffres.</text>
+</svg>
