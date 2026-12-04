@@ -32,7 +32,7 @@ SELECT {[Measures].[Amount]} ON COLUMNS,
 FROM [Vente];
 ```
 
-Les trois requêtes sont dans [`requetes_rapports.mdx`](resultats/requetes_rapports.mdx).
+Les trois requêtes sont dans [`requetes_MDX.txt`](resultats/requetes_MDX.txt).
 
 ![Le rapport détaillé dans le navigateur du cube](captures/c_montant_detail_complet.png)
 
