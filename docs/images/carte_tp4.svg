@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="TP4 : Cube OLAP">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs><style>.fl{animation:fl 5s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-7px)}}.cell{animation:ce 4s ease-in-out infinite}@keyframes ce{0%,60%,100%{opacity:1}30%{opacity:.55}} @media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<clipPath id="k"><rect x="1" y="1" width="598" height="248" rx="18"/></clipPath><g clip-path="url(#k)"><rect width="600" height="250" fill="#fff"/><rect width="600" height="7" fill="#c2410c"/><circle cx="520" cy="130" r="150" fill="#c2410c" opacity=".06"/></g><rect x="1" y="1" width="598" height="248" rx="18" fill="none" stroke="#cbd5e1"/>
+<rect x="28" y="34" width="54" height="28" rx="8" fill="#c2410c"/>
+<text x="55" y="54" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" xml:space="preserve">TP4</text>
+<text x="28" y="102" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#0f172a" text-anchor="start" xml:space="preserve">Cube OLAP</text>
+<text x="28" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Explorer les ventes par produit,</text>
+<text x="28" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">région et date.</text>
+<text x="28" y="212" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c2410c" text-anchor="start" xml:space="preserve">Ouvrir le TP  →</text>
+<g class="fl">
+<g transform="matrix(0.8660254 0.5 0.8660254 -0.5 396 94)">
+<rect x="1" y="1" width="31" height="31" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:0.00s"/>
+<rect x="34" y="1" width="31" height="31" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:3.63s"/>
+<rect x="67" y="1" width="31" height="31" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:3.26s"/>
+<rect x="1" y="34" width="31" height="31" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.89s"/>
+<rect x="34" y="34" width="31" height="31" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.52s"/>
+<rect x="67" y="34" width="31" height="31" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.15s"/>
+<rect x="1" y="67" width="31" height="31" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.78s"/>
+<rect x="34" y="67" width="31" height="31" rx="4" fill="#93c5fd" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.41s"/>
+<rect x="67" y="67" width="31" height="31" rx="4" fill="#bfdbfe" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.04s"/>
+</g>
+<g transform="matrix(0.8660254 0.5 0 1 396 94)">
+<rect x="1" y="1" width="31" height="31" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="16.5" y="21.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">12 090</text>
+<rect x="34" y="1" width="31" height="31" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="49.5" y="21.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">7 560</text>
+<rect x="67" y="1" width="31" height="31" rx="4" fill="#2563eb" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="82.5" y="21.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">17 550</text>
+<rect x="1" y="34" width="31" height="31" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="16.5" y="54.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">2 400</text>
+<rect x="34" y="34" width="31" height="31" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="49.5" y="54.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">8 600</text>
+<rect x="67" y="34" width="31" height="31" rx="4" fill="#047857" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="82.5" y="54.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">5 100</text>
+<rect x="1" y="67" width="31" height="31" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="16.5" y="87.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">415</text>
+<rect x="34" y="67" width="31" height="31" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="49.5" y="87.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">845</text>
+<rect x="67" y="67" width="31" height="31" rx="4" fill="#b45309" stroke="#ffffff" stroke-opacity=".25"/>
+<text x="82.5" y="87.5" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="7.755" font-weight="700" fill="#fff" text-anchor="middle" xml:space="preserve">304</text>
+</g>
+<g transform="matrix(0.8660254 -0.5 0 1 481.74 143.50)">
+<rect x="1" y="1" width="31" height="31" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:0.00s"/>
+<rect x="34" y="1" width="31" height="31" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:3.63s"/>
+<rect x="67" y="1" width="31" height="31" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:3.26s"/>
+<rect x="1" y="34" width="31" height="31" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.89s"/>
+<rect x="34" y="34" width="31" height="31" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.52s"/>
+<rect x="67" y="34" width="31" height="31" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:2.15s"/>
+<rect x="1" y="67" width="31" height="31" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.78s"/>
+<rect x="34" y="67" width="31" height="31" rx="4" fill="#1e40af" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.41s"/>
+<rect x="67" y="67" width="31" height="31" rx="4" fill="#1e3a8a" stroke="#ffffff" stroke-opacity=".25" class="cell" style="animation-delay:1.04s"/>
+</g>
+</g>
+</svg>

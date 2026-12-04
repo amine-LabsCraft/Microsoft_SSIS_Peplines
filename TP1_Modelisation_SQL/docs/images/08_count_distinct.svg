@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Le piège du COUNT après une jointure">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="619" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Le piège du COUNT après une jointure</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Combien de commandes contiennent un produit informatique ?</text>
+<text x="40" y="124" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Lignes de commande « Informatique »</text>
+<clipPath id="c1"><rect x="40" y="140" width="390" height="246" rx="8"/></clipPath><g clip-path="url(#c1)"><rect x="40" y="140" width="390" height="246" fill="#fff"/><rect x="40" y="140" width="390" height="30" fill="#eff6ff"/></g>
+<line x1="40" x2="430" y1="194" y2="194" stroke="#eef2f7"/>
+<rect x="41" y="218" width="388" height="24" fill="#fee2e2"/>
+<line x1="40" x2="430" y1="218" y2="218" stroke="#eef2f7"/>
+<line x1="40" x2="430" y1="242" y2="242" stroke="#eef2f7"/>
+<line x1="40" x2="430" y1="266" y2="266" stroke="#eef2f7"/>
+<rect x="41" y="290" width="388" height="24" fill="#fee2e2"/>
+<line x1="40" x2="430" y1="290" y2="290" stroke="#eef2f7"/>
+<line x1="40" x2="430" y1="314" y2="314" stroke="#eef2f7"/>
+<line x1="40" x2="430" y1="338" y2="338" stroke="#eef2f7"/>
+<line x1="40" x2="430" y1="362" y2="362" stroke="#eef2f7"/>
+<text x="52" y="160" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">ord_id</text>
+<text x="52" y="187" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">1</text>
+<text x="52" y="211" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">2</text>
+<text x="52" y="235" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">2</text>
+<text x="52" y="259" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">3</text>
+<text x="52" y="283" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">6</text>
+<text x="52" y="307" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">6</text>
+<text x="52" y="331" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">8</text>
+<text x="52" y="355" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">9</text>
+<text x="52" y="379" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">10</text>
+<text x="162" y="160" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">prod_id</text>
+<text x="162" y="187" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P01</text>
+<text x="162" y="211" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P02</text>
+<text x="162" y="235" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P03</text>
+<text x="162" y="259" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P04</text>
+<text x="162" y="283" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P01</text>
+<text x="162" y="307" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P02</text>
+<text x="162" y="331" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P03</text>
+<text x="162" y="355" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P04</text>
+<text x="162" y="379" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">P01</text>
+<text x="272" y="160" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Nouvelle commande ?</text>
+<text x="272" y="187" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="211" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="235" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">non, déjà comptée</text>
+<text x="272" y="259" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="283" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="307" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">non, déjà comptée</text>
+<text x="272" y="331" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="355" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<text x="272" y="379" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">oui</text>
+<rect x="40" y="140" width="390" height="246" rx="8" fill="none" stroke="#cbd5e1"/>
+<text x="40" y="418" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">9 lignes, mais 7 commandes : les commandes 2 et 6</text>
+<text x="40" y="437" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">contiennent chacune deux produits informatiques.</text>
+<g filter="url(#sh)"><rect x="480" y="110" width="680" height="210" rx="12" fill="#fff" stroke="#dc2626" stroke-width="1.6"/></g>
+<path d="M481 150 V122 a11 11 0 0 1 11 -11 H1148 a11 11 0 0 1 11 11 V150 z" fill="#fee2e2"/>
+<text x="500" y="136" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="start" xml:space="preserve">✗  SANS DISTINCT : 9</text>
+<text x="500" y="178" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">COUNT(ord_id)</text>
+<text x="500" y="206" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">La jointure crée une ligne par produit.</text>
+<text x="500" y="225" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Les commandes 2 et 6 sont comptées deux fois.</text>
+<text x="500" y="302" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="start" xml:space="preserve">On compte des lignes, pas des commandes</text>
+<g filter="url(#sh)"><rect x="480" y="345" width="680" height="210" rx="12" fill="#fff" stroke="#16a34a" stroke-width="1.6"/></g>
+<path d="M481 385 V357 a11 11 0 0 1 11 -11 H1148 a11 11 0 0 1 11 11 V385 z" fill="#dcfce7"/>
+<text x="500" y="371" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="start" xml:space="preserve">✓  AVEC DISTINCT : 7</text>
+<text x="500" y="413" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start" xml:space="preserve">COUNT(DISTINCT ord_id)</text>
+<text x="500" y="441" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Chaque numéro de commande ne compte qu'une fois.</text>
+<text x="500" y="537" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start" xml:space="preserve">Informatique 7 · Fournitures 5 · Mobilier 5</text>
+<text x="40" y="590" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve" font-style="italic">La somme des montants, elle, n'a pas besoin de DISTINCT : chaque ligne a son propre montant.</text>
+</svg>

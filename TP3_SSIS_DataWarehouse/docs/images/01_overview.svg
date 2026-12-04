@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img" aria-label="Vue d'ensemble : trois bases, deux packages">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1239" height="559" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Vue d'ensemble : trois bases, deux packages</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Les données avancent toujours de gauche à droite.</text>
+<g filter="url(#sh)"><path d="M40 190 v210 a100.0 16 0 0 0 200 0 v-210" fill="#fff" stroke="#2563eb" stroke-width="1.6"/><ellipse cx="140.0" cy="190" rx="100.0" ry="16" fill="#e2e8f0" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="140" y="236" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">GestionDB</text>
+<text x="140" y="256" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">base de gestion</text>
+<rect x="104.8" y="270" width="70.4" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="140" y="284" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Vendeur</text>
+<rect x="108.4" y="294" width="63.2" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="140" y="308" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Region</text>
+<rect x="104.8" y="318" width="70.4" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="140" y="332" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Produit</text>
+<rect x="101.2" y="342" width="77.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="140" y="356" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Commande</text>
+<rect x="83.2" y="366" width="113.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="140" y="380" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">LigneCommande</text>
+<g filter="url(#sh)"><path d="M520 190 v210 a100.0 16 0 0 0 200 0 v-210" fill="#fff" stroke="#0891b2" stroke-width="1.6"/><ellipse cx="620.0" cy="190" rx="100.0" ry="16" fill="#e2e8f0" stroke="#0891b2" stroke-width="1.6"/></g>
+<text x="620" y="236" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">GestionDBStaging</text>
+<text x="620" y="256" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">copie de travail</text>
+<rect x="584.8" y="270" width="70.4" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="284" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Vendeur</text>
+<rect x="588.4" y="294" width="63.2" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="308" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Region</text>
+<rect x="584.8" y="318" width="70.4" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="332" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Produit</text>
+<rect x="581.2" y="342" width="77.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="356" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">Commande</text>
+<rect x="563.2" y="366" width="113.6" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="620" y="380" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">LigneCommande</text>
+<g filter="url(#sh)"><path d="M1000 190 v210 a100.0 16 0 0 0 200 0 v-210" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/><ellipse cx="1100.0" cy="190" rx="100.0" ry="16" fill="#e2e8f0" stroke="#7c3aed" stroke-width="1.6"/></g>
+<text x="1100" y="236" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle" xml:space="preserve">DataDW</text>
+<text x="1100" y="256" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">entrepôt en étoile</text>
+<rect x="1054.0" y="270" width="92.0" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1100" y="284" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">DimProduit</text>
+<rect x="1057.6" y="294" width="84.8" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1100" y="308" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">DimRegion</text>
+<rect x="1064.8" y="318" width="70.4" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1100" y="332" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">DimTime</text>
+<rect x="1054.0" y="342" width="92.0" height="20" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="1100" y="356" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="middle" xml:space="preserve">FactVentes</text>
+<g filter="url(#sh)"><clipPath id="c1"><rect x="272" y="240" width="216" height="100" rx="12"/></clipPath><g clip-path="url(#c1)"><rect x="272" y="240" width="216" height="100" fill="#fff"/><rect x="272" y="240" width="216" height="5" fill="#2563eb"/></g><rect x="272" y="240" width="216" height="100" rx="12" fill="none" stroke="#cbd5e1"/></g>
+<text x="288" y="266" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="start" xml:space="preserve" letter-spacing="1">PACKAGE 1</text>
+<text x="288" y="288" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Copier</text>
+<text x="288" y="310" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">5 TRUNCATE</text>
+<text x="288" y="328" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">5 flux de données</text>
+<g filter="url(#sh)"><clipPath id="c2"><rect x="752" y="240" width="216" height="100" rx="12"/></clipPath><g clip-path="url(#c2)"><rect x="752" y="240" width="216" height="100" fill="#fff"/><rect x="752" y="240" width="216" height="5" fill="#7c3aed"/></g><rect x="752" y="240" width="216" height="100" rx="12" fill="none" stroke="#cbd5e1"/></g>
+<text x="768" y="266" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="start" xml:space="preserve" letter-spacing="1">PACKAGE 2</text>
+<text x="768" y="288" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Transformer</text>
+<text x="768" y="310" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">1 DELETE</text>
+<text x="768" y="328" font-family="'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">4 flux de données</text>
+<path d="M244 290 C257 290, 257 290, 270 290" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#m-src)"/>
+<path d="M490 290 C503 290, 503 290, 516 290" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#m-src)"/>
+<path d="M724 290 C737 290, 737 290, 750 290" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m-tf)"/>
+<path d="M970 290 C983 290, 983 290, 996 290" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#m-tf)"/>
+<g filter="url(#sh)"><rect x="40" y="450" width="570" height="84" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="60" y="478" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="start" xml:space="preserve" letter-spacing="1">POURQUOI UNE COPIE ?</text>
+<text x="60" y="502" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Les calculs se font sur la copie, sans ralentir la base de gestion.</text>
+<g filter="url(#sh)"><rect x="630" y="450" width="570" height="84" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="650" y="478" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="start" xml:space="preserve" letter-spacing="1">CONTRÔLE FINAL</text>
+<text x="650" y="502" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">20 ventes, 58 articles et 54 864 des deux côtés.</text>
+</svg>

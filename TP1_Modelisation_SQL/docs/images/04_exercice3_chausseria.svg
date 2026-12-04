@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Exercice 3 · Chausséria : ajouter des axes d'analyse">
+<defs><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker><marker id="m-src" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="m-tf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3aed"/></marker><marker id="m-dst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="m-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/></marker><marker id="m-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="m-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f172a"/></marker><marker id="m-amb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker><marker id="m-cy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0891b2"/></marker><marker id="m-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".08"/></filter></defs>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="40" y="52" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Exercice 3 · Chausséria : ajouter des axes d'analyse</text>
+<text x="40" y="78" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" xml:space="preserve">Genre, pointure et couleur deviennent trois dimensions, sans toucher aux axes existants.</text>
+<line x1="290" y1="290" x2="120" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="290" y1="290" x2="290" y2="150" stroke="#94a3b8" stroke-width="2"/>
+<line x1="290" y1="290" x2="460" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="290" y1="290" x2="120" y2="410" stroke="#d97706" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="290" y1="290" x2="290" y2="430" stroke="#d97706" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="290" y1="290" x2="460" y2="410" stroke="#d97706" stroke-width="2" stroke-dasharray="6 5"/>
+<g filter="url(#sh)"><rect x="205.0" y="267.0" width="170" height="46" rx="9" fill="#fff" stroke="#7c3aed" stroke-width="1.6"/></g>
+<text x="290" y="288" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">FAIT_VENTES</text>
+<text x="290" y="305" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle" xml:space="preserve">nombre_paires</text>
+<g filter="url(#sh)"><rect x="84.0" y="153.0" width="72" height="34" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="120" y="175" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">TEMPS</text>
+<g filter="url(#sh)"><rect x="244.0" y="133.0" width="92" height="34" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="290" y="155" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">MAGASIN</text>
+<g filter="url(#sh)"><rect x="419.0" y="153.0" width="82" height="34" rx="9" fill="#fff" stroke="#2563eb" stroke-width="1.6"/></g>
+<text x="460" y="175" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">MODÈLE</text>
+<g filter="url(#sh)"><rect x="84.0" y="393.0" width="72" height="34" rx="9" fill="#fff" stroke="#d97706" stroke-width="1.6"/></g>
+<text x="120" y="415" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">GENRE</text>
+<g filter="url(#sh)"><rect x="242.5" y="413.0" width="95" height="34" rx="9" fill="#fff" stroke="#d97706" stroke-width="1.6"/></g>
+<text x="290" y="435" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">POINTURE</text>
+<g filter="url(#sh)"><rect x="415.5" y="393.0" width="89" height="34" rx="9" fill="#fff" stroke="#d97706" stroke-width="1.6"/></g>
+<text x="460" y="415" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" xml:space="preserve">COULEUR</text>
+<rect x="52.5" y="475" width="94.9" height="22" rx="11" fill="#fff" stroke="#2563eb"/>
+<text x="100" y="490" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle" xml:space="preserve">axes de départ</text>
+<rect x="188.6" y="475" width="82.8" height="22" rx="11" fill="#fff" stroke="#d97706"/>
+<text x="230" y="490" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#d97706" text-anchor="middle" xml:space="preserve">axes ajoutés</text>
+<text x="620" y="136" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Paires vendues par magasin et par modèle</text>
+<clipPath id="c1"><rect x="620" y="152" width="500" height="102" rx="8"/></clipPath><g clip-path="url(#c1)"><rect x="620" y="152" width="500" height="102" fill="#fff"/><rect x="620" y="152" width="500" height="30" fill="#f5f3ff"/></g>
+<line x1="620" x2="1120" y1="206" y2="206" stroke="#eef2f7"/>
+<line x1="620" x2="1120" y1="230" y2="230" stroke="#eef2f7"/>
+<text x="632" y="172" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Magasin</text>
+<text x="632" y="199" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Chauss_Lyon</text>
+<text x="632" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Chauss_Bron</text>
+<text x="632" y="247" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Total</text>
+<text x="878" y="172" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Botte</text>
+<text x="878" y="199" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="end" xml:space="preserve">7 500</text>
+<text x="878" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="end" xml:space="preserve">7 000</text>
+<text x="878" y="247" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">14 500</text>
+<text x="988" y="172" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Escarpin</text>
+<text x="988" y="199" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="end" xml:space="preserve">5 000</text>
+<text x="988" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="end" xml:space="preserve">–</text>
+<text x="988" y="247" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">5 000</text>
+<text x="1108" y="172" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">Total</text>
+<text x="1108" y="199" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">12 500</text>
+<text x="1108" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">7 000</text>
+<text x="1108" y="247" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end" xml:space="preserve">19 500</text>
+<rect x="620" y="152" width="500" height="102" rx="8" fill="none" stroke="#cbd5e1"/>
+<g filter="url(#sh)"><rect x="620" y="290" width="500" height="130" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1"/></g>
+<text x="640" y="318" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="start" xml:space="preserve" letter-spacing="1">LIRE LE TABLEAU</text>
+<text x="640" y="342" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" xml:space="preserve">Un tableau multidimensionnel croise deux axes</text>
+<text x="640" y="364" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">Les années 2000 et 2001 sont additionnées : 5 000 + 2 500 = 7 500.</text>
+<text x="640" y="383" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start" xml:space="preserve">La case vide est normale : Bron n'a vendu aucun escarpin.</text>
+</svg>
