@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/SSIS-7%20packages-5C2D91" alt="SSIS : 7 packages">
   <img src="https://img.shields.io/badge/SSAS-Cube%20OLAP-C2410C" alt="SSAS : cube OLAP">
   <img src="https://img.shields.io/badge/Langages-T--SQL%20%7C%20MDX-336791" alt="T-SQL et MDX">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-7C3AED" alt="Licence MIT"></a>
 </p>
 
 <p align="center">
@@ -14,8 +15,10 @@
   <a href="#la-chaîne-complète">La chaîne</a> ·
   <a href="#une-vente-suivie-de-bout-en-bout">Une vente</a> ·
   <a href="#les-résultats">Résultats</a> ·
+  <a href="#trois-énigmes">Énigmes</a> ·
   <a href="#les-outils">Outils</a> ·
-  <a href="#lancer-le-projet">Lancer le projet</a>
+  <a href="#lancer-le-projet">Lancer le projet</a> ·
+  <a href="#auteur">Auteur</a>
 </p>
 
 # Business Intelligence avec SQL Server
@@ -24,7 +27,18 @@ Une entreprise enregistre ses ventes dans une base de données. Comment savoir *
 
 Ce dépôt y répond en quatre travaux pratiques, du premier `CREATE TABLE` jusqu'au cube OLAP. Chaque TP ajoute un maillon à la même chaîne, avec les mêmes données.
 
+### Par où commencer ?
+
+| Vous voulez… | Allez directement à |
+|---|---|
+| 👀 comprendre l'idée en une image | [Une vente suivie de bout en bout](#une-vente-suivie-de-bout-en-bout) |
+| 📊 voir ce que disent les chiffres | [Les résultats](#les-résultats) |
+| 🧩 tester vos réflexes SQL et SSIS | [Trois énigmes](#trois-énigmes) |
+| 🚀 tout relancer sur votre machine | [Lancer le projet](#lancer-le-projet) |
+
 ## Les quatre TP
+
+Cliquez sur une carte pour ouvrir le TP.
 
 <table>
   <tr>
@@ -41,6 +55,8 @@ Ce dépôt y répond en quatre travaux pratiques, du premier `CREATE TABLE` jusq
 
 ## La chaîne complète
 
+Suivez les points : ce sont les ventes qui voyagent.
+
 <p align="center">
   <img src="docs/images/chaine.svg" alt="GestionDB, staging, DataDW, cube Vente et rapports, avec le TP qui réalise chaque passage" width="100%">
 </p>
@@ -55,6 +71,8 @@ La même vente change de forme à chaque étape, mais jamais de montant.
 
 ## Les résultats
 
+L'informatique réalise plus des deux tiers des ventes, mais un mois lui résiste.
+
 <p align="center">
   <img src="docs/images/resultats.svg" alt="Ventes 2025 par mois et par catégorie : l'informatique domine, sauf en février" width="100%">
 </p>
@@ -68,6 +86,37 @@ La même vente change de forme à chaque étape, mais jamais de montant.
 | Mobilier | 2 400 | 8 600 | 5 100 | **16 100** | 29,3 % |
 | Fournitures | 415 | 845 | 304 | **1 564** | 2,9 % |
 | **Total** | **14 905** | **17 005** | **22 954** | **54 864** | **100 %** |
+
+</details>
+
+## Trois énigmes
+
+Trois pièges rencontrés pendant les TP. Cherchez la réponse avant de cliquer.
+
+**1. Les produits fantômes.** La table contient quatre produits « Informatique ». Pourtant, le test `category == "Informatique"` n'en trouve aucun. Où sont-ils passés ?
+
+<details>
+<summary><b>Voir la réponse</b></summary>
+
+> Ils n'ont pas bougé. La colonne est en `NCHAR(30)` : SQL Server ajoute 18 espaces après le mot, et SSIS les compte dans la comparaison. `TRIM(category) == "Informatique"` retrouve les quatre lignes. → [Le piège NCHAR, TP2](TP2_SSIS_Packages/README.md#11-le-piège-nchar-et-la-fonction-trim)
+
+</details>
+
+**2. La table impossible à vider.** `FactVentes` est déjà vide. Pourtant, SQL Server refuse `TRUNCATE TABLE DimProduit`. Pourquoi ?
+
+<details>
+<summary><b>Voir la réponse</b></summary>
+
+> Une clé étrangère de `FactVentes` pointe vers `DimProduit`, et cela suffit à bloquer `TRUNCATE`, même sans aucune ligne. La solution : `DELETE`, en commençant par les ventes. → [Le piège TRUNCATE, TP3](TP3_SSIS_DataWarehouse/README.md#12-le-piège-truncate)
+
+</details>
+
+**3. Les 22 erreurs.** Le déploiement du cube affiche 22 messages rouges, pour une seule cause. Laquelle ?
+
+<details>
+<summary><b>Voir la réponse</b></summary>
+
+> Ce n'est pas vous qui lisez l'entrepôt, c'est le serveur Analysis Services. Il suffit de choisir son compte de service et de lui donner le droit de lire `DataDW`. → [Le piège du compte de service, TP4](TP4_SSAS_Cube_OLAP/README.md#11-le-piège-du-compte-de-service)
 
 </details>
 
@@ -104,6 +153,23 @@ La même vente change de forme à chaque étape, mais jamais de montant.
 4. **[TP3](TP3_SSIS_DataWarehouse/README.md#5-démarrage-rapide)** : remplissez l'entrepôt.
 5. **[TP4](TP4_SSAS_Cube_OLAP/README.md#5-démarrage-rapide)** : déployez le cube et explorez-le.
 
+## Auteur
+
+<p align="center">
+  <img src="docs/images/signature.svg" alt="Un dernier flux SSIS : la source est Amine Ait Ali, la transformation est la licence MIT, la destination, c'est vous" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/amine-LabsCraft"><img src="docs/images/carte_github.svg" alt="GitHub d'Amine Ait Ali" width="32%"></a>
+  <a href="https://amine-aitali-5752.netlify.app/"><img src="docs/images/carte_portfolio.svg" alt="Portfolio d'Amine Ait Ali" width="32%"></a>
+  <a href="LICENSE"><img src="docs/images/carte_licence.svg" alt="Licence MIT" width="32%"></a>
+</p>
+
+<p align="center">
+  <b>Amine Ait Ali</b> : <a href="https://github.com/amine-LabsCraft">GitHub</a>, <a href="https://amine-aitali-5752.netlify.app/">portfolio</a><br>
+  Projet sous <a href="LICENSE">licence MIT</a>
+</p>
+
 ---
 
 <p align="center">
@@ -112,5 +178,5 @@ La même vente change de forme à chaque étape, mais jamais de montant.
   <img src="docs/images/logos/ensa.jpeg" height="64" alt="ENSA Khouribga">
 </p>
 <p align="center">
-  Réalisé par <a href="https://github.com/amine-LabsCraft"><b>Amine AIT ALI</b></a> · ENSA Khouribga, filière IID · 2026-2027
+  <sub>ENSA Khouribga, filière IID · 2026-2027</sub>
 </p>
